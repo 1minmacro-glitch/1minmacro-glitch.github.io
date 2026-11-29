@@ -1098,5 +1098,321 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "checked_at_utc": "2026-11-29T23:00:32.877927+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美, 관세 25% 인상 여지…韓, G20 정상회의서 '15% 사수' 총력 - 신아일보",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 4.5,
+        "deviation": -3.7,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "사우디·후티, ‘항구 전쟁’ 격화…홍해 물류 거점까지 확전 - www.sisaworld.kr",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": 0.6,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 11.2,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 11월 신규 고용 8만5000명 전망…연준 금리 인상 변수 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 경제 ‘고성장·고물가’ 동시 압박…연준 금리 인상론 부상 - 뉴스비전e",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[김대호 인물] 미셸 보먼 \"금리인상 블랙아웃\" ... 미국 연준(Fed ) 부의장 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 금리 인상 확률 99% 도달 | 28 11월 2026 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "AI 변동성 속 미 고용·금리 인상 시험대 - 데일리바이트(DAILY BYTE)",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "뉴욕 연은 총재 \"인플레 2% 복귀 위해 추가 금리인상 필요\" > 시애틀 뉴스/핫이슈 - SeattleN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[뉴욕환시] 달러, 위험선호 회복·연준 긴축 전망에 상승 | - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "물가 잡자니 AI주 불안…워시 '금리 인상' 딜레마 - 뉴시스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "비트코인(BTC) 금리 인상 98.6%에도 ‘투매’는 없었다 - 코인리더스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Midwest economy stagnant ahead of possible December Fed rate hike - FOX 32 Chicago",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "A Fed Rate Hike Becomes 99% Likely | 28 Nov 2026 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq - cwibc.co.id",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In - 24/7 Wall St.",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.2,
+        "deviation": -0.0,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.6,
+        "headline_count": 29,
+        "matched": [
+          {
+            "title": "“12·3 대법원 앞 탄핵반대 집회 검토”…국힘, 계엄 2주년 강공 예고 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계파 갈등 빠진 여야...계엄 2주년 앞두고 '조희대 탄핵' 설전 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 선포만큼의 역사적 오점\"…전국 법관 대표들 공동입장 낼까 - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘曺 탄핵’ 추진에 강경해진 野…‘계엄 2년’ 대응 혼란 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[12월 정국전망] 12·3 계엄 2주기와 예산안…이재명 대통령의 연말 정국 시험대 - 강릉뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2주기 앞 ‘사분오열’ 野…대여투쟁보다 힘겨운 ‘집안싸움’ - 에너지경제신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2주년 앞둔 국민의힘…사과·장외집회 놓고 내홍 - 울산매일 - 울산최초, 최고의 조간신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년 '조희대 탄핵'으로 정면충돌…12·3 여야 여론전 총력 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "이번엔 이재명 미스테리...\"윤석열 계엄만큼이나 미스테리가 아닐수 없다\" - 한국NGO신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년 '조희대 탄핵'으로 정면충돌…12·3 여야 여론전 총력 - 부산파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국민의힘, ‘탄핵 공조’ 책임론 공방 재점화… 12·3 계엄 직후 ‘탄핵 반대 당론’ 결정 과정은 어땠나 - 의회신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "법관회의 ‘D-1’…혁신당 “탄핵 반대 법관들, 계엄 땐 왜 침묵했나” - 서울신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "예산안 처리 시한 D-3…조희대 탄핵·계엄에 꼬이는 여야 협상 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 조희대 탄핵소추안 이번 주 발의할 듯…범여권 공조도 강조 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[12·3 계엄 2년] 초유의 대법원장 탄핵으로 번진 계엄…사법파동 오나 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "예산안 처리 시한 임박…탄핵 등 맞물려 여야 협상 난항 - 신아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'계엄사태 2년' 국힘, '사과·탄핵' 투쟁방식 두고 고심 - 충남일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[12·3 계엄 2년] '내란 우두머리' 1심 무기징역 윤석열…한덕수는 파기환송 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌재가 부정한 尹 계엄 명분…2년 뒤 집권당 권한 논쟁으로 되살아나다 - 신동아",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "22대 국회 탄핵안 20건…직전 대비 연평균 2.5배 - 동행미디어 시대",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judges’ Conference Opposes Impeachment of Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The unprecedented 'Chief Justice Impeachment' political crisis...A Turning Point in the Judicial Sector's Collective Backlash - 뉴스웍스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment isn't only for presidents. How does the process work for Cabinet secretaries? - NewsBreak: Local News & Alerts",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "After Impeachment and Arrest of President, Paraguay Ex-Minister Arrested Over Corruption, Bribery Linking Him to Collapse of Country’s Largest Bank - Parallel Facts News",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 13.5,
+        "deviation": 3.1,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "공급과잉 우려 심리에 11월27일 국제유가 하락 - 에너지신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "“ℓ당 100원 더 쌌을 것”… 국제 유가 하락에 최고가격제 종료 촉구 목소리 - 서울신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "중동 긴장 고조로 최근 유가 하락세에 제동-CNN - 뉴시스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "3 Airline Stocks To Watch As Lower Oil Prices Ease Fuel Costs - Yahoo Finance",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.0,
+        "deviation": 0.0,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 27,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 23.81,
+      "regime": "변동성 확대",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
