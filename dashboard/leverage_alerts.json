@@ -4113,5 +4113,23 @@
         "resolved": false
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "checked_at_utc": "2026-11-29T17:00:33.344252+00:00",
+    "threshold": 8.0,
+    "hits": [
+      {
+        "ticker": "3LCO.L",
+        "name": "Coinbase",
+        "latest_vol": 2148421,
+        "avg_vol": 113752,
+        "ratio": 18.9,
+        "price": 0.0165,
+        "date": "2026-11-27",
+        "followup": {},
+        "resolved": false
+      }
+    ]
   }
 ]
