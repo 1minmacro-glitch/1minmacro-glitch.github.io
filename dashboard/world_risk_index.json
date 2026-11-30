@@ -1414,5 +1414,380 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "checked_at_utc": "2026-11-30T23:00:30.576473+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 2.2,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "New Tariff on Brazilian Aircraft, Higher Tariff on All Sugar Imports Under Consideration - Sandler, Travis & Rosenberg, P.A.",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "USTR Announces Affirmative Section 301 Determinations and Proposes New Tariffs on 14 Trading Partners to Address Structural Excess Capacity - JD Supra",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Minister says progress made towards a US tariff exemption for Irish whiskey - Irish Echo Newspaper",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "Loblaw opposes new tariff on canned, frozen vegetables - Supermarket News",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 3.6,
+        "deviation": -1.4,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.5,
+        "deviation": -0.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 14.4,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉각 - 뉴스투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美금리 인상 확률 99%에도 나스닥 반등…코스피 6% 폭등, 상승세 이어질까 - 녹색경제신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 국채 금리, 연준 금리 인상 기정사실화 속 1주일 만의 최고치 부근서 숨 고르기 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "호주달러, 연준 금리 인상 기대 확대에 지지 기반 확보 난항 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금리 인상 압박에 美 국채값 하락…2년물 금리 4.77%｜Global Money Club - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "빌 애크먼의 역발상…금리 인상에도 연말 강세장 - OBC 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "테슬라 주가 전망: 연준 금리 인상 베팅에 차익 실현 압력 커질까 - Traders Union",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준, 12월 금리 인상: 시장은 왜 우려하는가? - Vietnam.vn",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "주식시장 불안이 연준의 금리 인상을 막지 못할 수도 있는 이유 - Mezha.net",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 달러화: 연준 금리 인상 베팅이 연말 강세 뒷받침 - MUFG - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준: 추가 금리 인상 3회 예상 - 도이체방크 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 달러: 고용지표, 연준 금리 인상 기대 뒷받침할 전망 - ING - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 9월 금리인상 확률 85%…고유가·환율 상승에 한은 부담 커졌다 - 쿠키뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "How will Fed rate hikes impact markets? - UBS",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bond traders are betting on more Fed rate hikes beyond December - MarketWatch",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January - CU Today",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Three more Federal Reserve rate hikes expected - Deutsche Bank - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Almost All Fed Officials See Another Rate Hike Ahead. What It Means If You Have a HELOC - Money Talks News",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.2,
+        "deviation": 3.2,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 15.8,
+        "headline_count": 33,
+        "matched": [
+          {
+            "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음 - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄사태 2년] ②탄핵 연대 해체된 여당…계엄 강 못넘은 야당 - 연합뉴스 한민족센터",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[국제칼럼] 징계성 탄핵과 경고성 계엄 - 국제신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계파 갈등 빠진 여야...계엄 2주년 앞두고 '조희대 탄핵' 설전 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "12·3 계엄 2주년 앞두고…범여권 5당, 조희대 대법원장 탄핵 공동 추진 - www.dt.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "부산 고교 ‘윤석열 탄핵 결정문’ 수업 논란… 정치 편향인가, 헌법 교육인가 - 아이엠피터뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2주기 앞둔 국민의힘…맞불이냐 침묵이냐 '딜레마' 어쩌나 - 데일리안",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘曺 탄핵’ 추진에 강경해진 野…‘계엄 2년’ 대응 혼란 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘계엄만큼 민주주의 오점’… 국내외 ‘曺 탄핵’ 반발 확산[사설] - 문화일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與 \"조희대 탄핵 이번주 가닥\"..예산안·계엄 2주년 맞물려 정국 격랑 - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“12·3 대법원 앞 탄핵반대 집회 검토”…국힘, 계엄 2주년 강공 예고 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년, 헌법 고치자는 외침은 여야 충돌에 멈췄다 : 정치 - 재경일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄사태 2년] ⑤ 경찰 '계엄가담' 신뢰 회복 숙제…수사책임 더커져 - 연합뉴스 한민족센터",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "장동혁, 대전 이어 문경서 \"이재명 탄핵하자\"…임이자 \"장 대표 중심으로 똘똘 뭉쳐야\" - 폴리뉴스 Polinews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2주기 앞 ‘사분오열’ 野…대여투쟁보다 힘겨운 ‘집안싸움’ - 에너지경제신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년에도 여야 내홍 지속…강성층에 갇힌 정치 : 정치 - 재경일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄만큼의 민주주의 오점\"…전국 법관 대표들 공동입장 낼까 - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년 '조희대 탄핵'으로 정면충돌…12·3 여야 여론전 총력 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "이번엔 이재명 미스테리...\"윤석열 계엄만큼이나 미스테리가 아닐수 없다\" - 한국NGO신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "진보당 정태흥, 12·3 계엄 2년 맞아 조희대 탄핵 촉구 - 한국사회복지저널",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "View / Ramaphosa’s political capital shrinks despite impeachment win - Semafor",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Vergecast hosts: Nvidia's Jensen Huang reinstatement is 2026's disaster of the year, and an impeachment will follow - BigGo Finance",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judges Break Silence Against Chief Justice Impeachment Push - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"Shaking the foundation of judicial independence to its core\"…Judicial representatives oppose the push for the impeachment of Cho Hee-dae - 뉴스웍스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The unprecedented 'Chief Justice Impeachment' political crisis...A Turning Point in the Judicial Sector's Collective Backlash - 뉴스웍스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment isn't only for presidents. How does the process work for Cabinet secretaries? - NewsBreak: Local News & Alerts",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.3,
+        "deviation": 1.5,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "중동 원유 수출 지속에 뉴욕유가 하락…WTI 0.82%↓ - 연합뉴스TV",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "유가 하락에 오스트리아, 연료비 지원 축소 - Investing.com 한국어",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "국제유가 하락에도 등유값 고공행진…정부, 최고가격제 조정 고심 - 서울뉴스통신",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "독일 11월 소비자물가 2.6％↑…유가 하락에 인플레 둔화 - 연합뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "중동 수출 이어지자 국제유가 하락…WTI 0.82% 내려 : 금융 - 재경일보",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "뉴욕증시, AI주 강세 앤트로픽 급등·나스닥 1.45%↑...국제유가 하락 WTI 0.82%↓ - 퍼블릭타임스",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.0,
+        "deviation": 0.0,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 29,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 21.96,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
