@@ -1789,5 +1789,335 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "checked_at_utc": "2026-12-01T23:00:30.423015+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 1.5,
+        "headline_count": 20,
+        "matched": [
+          {
+            "title": "Paper, plastic groups respond to new tariff proposal - Packaging Dive",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 3.3,
+        "deviation": -1.8,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 11.2,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美 연준 연말 추가 긴축 전망 확산…12월 금리 결정에 쏠린 눈 - 제민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "제 금값, 연준 금리 인상 전망에 3,600달러대로 밀려…1월 최고가 대비 35% 하락 - 시애틀코리안데일리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준: AI 리스크로 복잡해진 금리 인상 전망 - BNY - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 국채 10년물 금리 5% 재돌파…고용·제조업 호조에 추가 긴축 베팅 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[재정운용] 연준 12월 금리 인상 전망: HELOC, 모기지, CD 금리는 어떻게 달라지나 - 미주조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[마켓인사이드] 다시 시작된 연준의 시간…12월 FOMC, 금리 인상폭에 촉각 - 뉴스투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 고용보고서 앞두고 국채금리 상승…연준 추가 긴축에 촉각 - 제민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "12월 금리 인상 확률 95%...비트코인(BTC)·금, 언제까지 떨어지나 - 코인리더스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "월가 전문가 \"내년 원유 공급 과잉 심화…연준 금리 인상 논의 시대착오적\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "FT \"한국 주가 부양책은 임시방편\", 미국 금리 인상 리스크에 글로벌 증시 불안 - 비즈니스포스트",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve's Return To Rate Hikes Pushes High-Yield Savings Yields Back Toward 4.4% APY - Foreign Policy Journal",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hikes in 2027 loom as Wall Street brokerages turn hawkish - Mortgage Professional America",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve: AI risks complicate rate hike outlook - BNY - FXStreet",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "How will Fed rate hikes impact markets? - UBS",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed Could Be Making Big Mistake with Another Rate Hike, Apollo’s Chief Economist Says - Benzinga",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Mortgage rates edge lower ahead of expected Fed rate hike - HousingWire",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.9,
+        "deviation": -0.7,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 14.1,
+        "headline_count": 37,
+        "matched": [
+          {
+            "title": "비상계엄 2년…민주 ’끝없는 청산’ vs 국힘 ’못 건넌 계엄의 강’ - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄에는 침묵, 탄핵에는 분노‥선택적 분노하는 법관들 - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "정쟁 소재 전락한 '비상계엄'...한 발짝도 못 나간 국회 2년 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"탄핵 집회에서 꿈 찾아\"…비상계엄 막은 시민들 '거리의 경험' 남았다 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄에는 침묵, 탄핵에는 분노”‥법관들의 ‘선택적 분노’ 비판 확산 - 뉴스21통신",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"인용 가능성 높다\"면서 ‘예산안’ 먼저…탄핵 ‘숨 고르기’ - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 후 2년…‘87년 합의’의 해체 [신진욱의 시선] - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄 2년]②與, 조국혁신당과 갈등에 내분도…계엄 극복 못한 국힘, 내홍 시달려 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "송영길, 계엄엔 자제, 탄핵엔 결집…법관들의 두 얼굴 - OBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄사태 2년] ②탄핵 연대 해체된 여당…계엄 강 못넘은 야당 - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년째 ‘계엄 수렁’… 野 반성 대신 장외로, 與는 다시 “내란 청산” - 동아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "이진관 재판부, 한덕수 판결문에서 ‘계엄 직후 한동훈’ 내심 추정 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄의 밤에서 파면의 봄까지…'12·3 계엄' 역사의 공간들 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년 지났지만 통합은?…거리·온라인서 이어지는 갈등 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄 뒤 사법부 뭘 그리 잘못했나”…판사들, 강경론 세졌다 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음 - 시사일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄에는 침묵하고 탄핵에는 분노하는 법관들 - OhmyNews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "최혁진 국회의원. 계엄엔 침묵한 법관대표회의 , 대법원장 방탄엔 집단행동 … - 경찰뉴스24",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주당, 조희대 탄핵안 260쪽 완성…발의 시점 저울질 - 법치뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄때 사법부가 대응 안했다고?”…판사들 강경 입장 낸 이유 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "View / Ramaphosa’s political capital shrinks despite impeachment win - Semafor",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party: \"Ruling Party Invites Judicial Crisis with Special Counsel 'Self-Appointment' and Rampant Impeachment of Chief Justice Cho\" - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Rappler. . Rodrigo Duterte pleads not guilty in ICC trial | The wRap\n\nHere are today's headlines – the latest news in the Philippines and around the world:\n\n* Rodrigo Duterte pleads not guilty to crimes against humanity case before ICC \n* ICC meets under cloud of US sanctions \n* Sara Duterte to testify in impeachment trial \n* Spain's conservatives win election, expected to rule with far right \n* GOT7’s Mark Tuan is getting married\n\nhttps://www.rappler.com/video/daily-wrap/november-30-2026/ - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Vergecast hosts: Nvidia's Jensen Huang reinstatement is 2026's disaster of the year, and an impeachment will follow - BigGo Finance",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judges Break Silence Against Chief Justice Impeachment Push - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Reform Party chief begins indefinite hunger strike to oppose Chief Justice Jo's impeachment - 헤럴드경제",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.6,
+        "deviation": -0.5,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 3.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[금/유가] 금, 달러 강세에 하락…유가는 호르무즈 기뢰 공격에 급등 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, 또다시 이란 협상 차단…유가 5% 급등 - BeInCrypto",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제유가 5% 급등…호르무즈 유조선 3척 기뢰 충돌·수요 회복 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[속보] 국제유가, 급등⋯WTI 4.87% ↑ - 이투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "원·달러 NDF 2.3원 상승, 유가·미 금리 급등 - 이투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Oil prices surge amid fresh attacks, surplus warnings - Transport Topics",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 0.0,
+        "deviation": 3.8,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 27,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 19.26,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 3.63,
+          "win_rate_20d": 53.8,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 2.11,
+          "win_rate_20d": 60.0,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
