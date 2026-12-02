@@ -4390,68 +4390,20 @@
   },
   {
     "date": "2026-12-02",
-    "checked_at_utc": "2026-12-02T16:15:26.685767+00:00",
+    "checked_at_utc": "2026-12-02T17:00:26.960020+00:00",
     "threshold": 8.0,
     "hits": [
       {
         "ticker": "3LNI.L",
         "name": "NIO",
-        "latest_vol": 28403,
+        "latest_vol": 23961,
         "avg_vol": 1252,
-        "ratio": 22.7,
-        "price": 0.93,
+        "ratio": 19.1,
+        "price": 0.8944,
         "date": "2026-12-02",
         "followup": {},
-        "resolved": false,
-        "opportunity": {
-          "ticker": "3LNI.L",
-          "fetched_at_utc": "2026-12-02T16:15:26.051897+00:00",
-          "as_of_candle": "2026-12-02",
-          "opportunity_score": 51.79,
-          "components": {
-            "rvol": {
-              "score": 30.0,
-              "ratio": 22.69,
-              "max": 30,
-              "source": "yfinance Volume"
-            },
-            "trend": {
-              "score": 6.25,
-              "max": 25,
-              "source": "yfinance OHLC",
-              "rsi": 26.59,
-              "macd_hist": 0.0264,
-              "price_sma20_gap_pct": -38.38,
-              "high_52w_distance_pct": -97.37
-            },
-            "vol_price_match": {
-              "score": 0.0,
-              "max": 15,
-              "same_day_pct": -22.5,
-              "source": "yfinance OHLCV"
-            },
-            "relative_strength": {
-              "score": null,
-              "max": 15,
-              "source": "yfinance(ETF+benchmark)"
-            },
-            "short_squeeze": {
-              "score": null,
-              "max": 10,
-              "source": "yfinance .info(FINRA 집계)"
-            }
-          },
-          "flags": {
-            "event_distance": null,
-            "regime_vol": {
-              "vix": 18.87,
-              "vix_3mo_avg": 18.77,
-              "regime": "평상시"
-            }
-          }
-        }
+        "resolved": false
       }
-    ],
-    "source": "realtime_preclose"
+    ]
   }
 ]
