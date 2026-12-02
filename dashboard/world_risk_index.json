@@ -2119,5 +2119,291 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "checked_at_utc": "2026-12-02T23:00:31.683059+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 1.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[김대호 진단] 트럼프 관세폭탄과 아담 스미스의 통곡 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 3.0,
+        "deviation": -1.5,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 1.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美국무 \"러·우 전쟁 나토로 확전시 엄청난 위험\" 경고 - 이데일리",
+            "direction": "악화",
+            "score": 35
+          },
+          {
+            "title": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고 - VOA 한국어 홈페이지",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": 1.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 9.4,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "씨티그룹, 12월에 이어 1월에도 연준 금리 인상 전망 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 12월 금리 인상 전망 만장일치…세계 경제 '고금리 장기화' 경고등 - 지이코노미",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 10년물 국채금리 5% 재돌파…경기 호조에 연준 추가 금리 인상 전망 확산 - 더구루",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 금리 세 차례 인상 전망에 반론…“시장 기대 과도” - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금: 연준 금리 인상 위험에도 회복세 강화 – TD Securities - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "임팩스 \"연준 12월 금리 인상 이미 반영…관건은 점도표\" - 블루밍비트",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "비트코인, AI발 금리 상승에 고전⋯연준 긴축도 부담 - 블록미디어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "12월 9일 연준 금리인상…암호화폐 금 금리 유동성 변화 - BeInCrypto",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "“연준 금리 0.5%p 인상? 과도한 걱정” KIC, 런던서 글로벌 채권시장 점검 - 이데일리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[GAM] 옵션시장, 내년 후반 연준 금리 인하 베팅 추가 확대 - 뉴스핌",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "시티그룹, 매파적 지표 잇따르자 1월 연준 금리 인상 전망 추가 - TradingView",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "주식시장에 또 악재…Citi, 1월 연준 추가 금리 인상 전망 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "유로화, 연준 금리 인상 기대 속 20개월 만의 저점 부근에서 등락 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets - MarketForces Africa",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.8,
+        "deviation": -2.3,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 10.6,
+        "headline_count": 36,
+        "matched": [
+          {
+            "title": "비상계엄 D-1, '조희대 탄핵안' 완성...국힘 장외로 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[비상계엄 2년]국민통합 외쳤지만…‘이념적 양극화’ 심화 우려 - 대한경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[계엄 2년]\"왜 침묵했나\" 조희대 아직 시빗거리…탄핵 찬반으로 확전 - 더팩트",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년, 아직도 ‘탄핵의 강’을 건너지 못한 보수 - 최보식의언론",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, '계엄 2년' 맞아 의원·지역위원장 연석회의…'국민주권의 날' 기념식 참석도 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2년...출구 없는 '극한 대립' - Tbc.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄에는 침묵, 탄핵에는 분노‥선택적 분노하는 법관들 - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "유승민 “탄핵의 강 건너라”…계엄 2년, 보수에 던진 직격탄 - 쿠키뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[정치문법] 조희대 탄핵안 완성…민주당은 입증, 국민의힘은 설득 - 투데이신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘, 계엄 2년 공소청 앞 대규모 집회…\"李대통령 재판 재개·탄핵\" - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2주년, '조희대 탄핵안' 완성...국힘 장외로 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2년…민주 ’끝없는 청산’ vs 국힘 ’못 건넌 계엄의 강’ - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2주년 하루앞 유승민 \"국민 앞 엎드려 사죄, 尹 대통령 배출 정당으로서 통렬히 반성\" - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "정쟁 소재 전락한 '비상계엄'...한 발짝도 못 나간 국회 2년 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"탄핵 집회에서 꿈 찾아\"…비상계엄 막은 시민들 '거리의 경험' 남았다 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄에는 침묵, 탄핵에는 분노”‥법관들의 ‘선택적 분노’ 비판 확산 - 뉴스21 통신",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 후 2년…‘87년 합의’의 해체 [신진욱의 시선] - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party: \"Ruling Party Invites Judicial Crisis with Special Counsel 'Self-Appointment' and Rampant Impeachment of Chief Justice Cho\" - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Two years after martial law: Is constitutional order restored? - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.5,
+        "deviation": -3.9,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[금/유가] 호르무즈 해협 선박 공격 재개에 유가 상승세 지속…금값도 1.5%↑ - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "정유업계 “국제유가 안정세…‘최고가격제’ 출구전략 논의를” - 한겨레",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.6,
+        "deviation": -0.6,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 20,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 18.38,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 3.63,
+          "win_rate_20d": 53.8,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 2.11,
+          "win_rate_20d": 60.0,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
