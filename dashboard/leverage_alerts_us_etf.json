@@ -33,5 +33,12 @@
     "threshold": 8.0,
     "hits": [],
     "source": "realtime_preclose_us_etf"
+  },
+  {
+    "date": "2026-12-03",
+    "checked_at_utc": "2026-12-03T20:45:09.690814+00:00",
+    "threshold": 8.0,
+    "hits": [],
+    "source": "realtime_preclose_us_etf"
   }
 ]
