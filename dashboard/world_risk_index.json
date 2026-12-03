@@ -2405,5 +2405,346 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "checked_at_utc": "2026-12-03T23:00:33.937470+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 2.2,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Policy Backgrounder: New Tariffs – What’s at Stake for Business - The Conference Board",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Lamborghini Hit Buyers With Tariff Hikes on Cars Already Ordered. It’s Still Suffering - The Drive",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.8,
+        "deviation": -0.6,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Despite talk of an Iran peace deal, Lebanon’s war grinds on - Deccan Herald",
+            "direction": "완화",
+            "score": -35
+          }
+        ],
+        "moving_avg_30d": 0.5,
+        "deviation": -0.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 9.4,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "'실질' 금리 제로..연준의 금리 인상 여지 시사 - TradingView",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프 \"워시가 전화했다\"…금리인상 앞두고 \"내려라\" - 이데일리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "씨티그룹: 연준, 2027년 1월까지 금리 인상 - IDNFinancials",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준이 더 무겁게 보는 변수가 있다 금리 인상 너무 겁먹을 필요 없습니다 - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "'실질' 금리가 0%인 것은 연준에 금리 인상 여지가 있음을 보여준다: 맥기버 - TradingView",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "JP모건 \"내년에도 美 노동시장 강세…인플레·금리 인상 압력\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "'실질' 금리가 0%인 것은 연준에 금리 인상 여지가 있음을 보여준다: 맥기버 - TradingView",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 10년물 국채금리 5% 재돌파…경기 호조에 연준 추가 금리 인상 전망 확산 - 더구루",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준, 11월 고용지표 불확실성 속 금리 인상 준비 - 데일리바이트(DAILY BYTE)",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Market Minute: A Fed rate hike for the holidays - The Real Economy Blog",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bank of America bets on three straight Fed rate hikes, but Charlotte analyst sees a likelier stall - The Business Journals",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors. - The Motley Fool",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News - Breaking News, Latest News and Videos",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.4,
+        "deviation": -2.0,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 14.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[이재윤 칼럼] 12·3 계엄, 빛의 혁명, 대법원장 탄핵 - 영남일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"계엄은 큰 잘못…국민이 됐다고 할 때까지 사과해야\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "개혁신당 \"조희대 탄핵은 12·3 계엄 같은 헌법 파괴\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄은 잘못” 한동훈, 장동혁 겨냥 “국민이 됐다고 할 때까지 사과해야” - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘계엄=내란’ 부각하며 ‘曺 탄핵’ 동력 삼으려는 與 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"尹 계엄 진솔하게 사과해야...탄핵 대신 조기퇴진 설득 못해 죄송\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "윤석열 탄핵에서 조희대 탄핵으로…끝없는 대치 - 매일일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'계엄 2주년' 한자리 모인 민주당…'조희대 탄핵' 동력 결집 - 아이뉴스24",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "혁신당, 계엄 2년 맞아 \"해법은 조희대 탄핵·사법 개혁\" - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년, 우재준 “탄핵 찬성했다고 배신자라 할 수 없어”…국민의힘 천안 최고위서 자성 > 뉴스 - 천안신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김민석 \"계엄 당시 사법부 대응 부끄러워\"…조희대 탄핵 당위성 강조 - www.hidomin.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2주년...'내란 종식' vs '내란 몰이' 공방 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "천하람 “비상계엄도 대법원장 탄핵도 헌법 파괴...끝까지 맞설 것” - M이코노미뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2년...인권위, '윤석열 방어권 보장' 사과 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"尹도 비상계엄 사과했으면‥복당 문제 정치적 해결 어려워\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"비상계엄은 큰 잘못, 국민이 '그만'할 때까지 사과드려야\" - 프레시안",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[무등의 아침] 박균택 “12·3 비상계엄에 입 다물고 조희대 탄핵에 반발?…법관들, 내부 문제에 먼저 자성해야” - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2주년...'내란 종식' vs '내란 몰이' 공방 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Gi-in urges president to oppose chief justice impeachment - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘Possible chaos!’ Luistro urges SC to rule fast on Sara Duterte’s impeachment petition - Politiko.com.ph",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Gi-in, on Hunger Strike Against Cho Hee-dae's Impeachment, Says at National Sovereignty Ceremony: \"Let's Stop Branding People as Insurrectionists\" - 아시아경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korean President Lee Rebukes Lee Gi-in's Plea to Oppose Chief Justice Cho's Impeachment - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party Includes Peru and Pakistan Cases in 260-Page Impeachment Motion Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Two years after martial law: Is constitutional order restored? - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Senate Impeachment Court Asserts Independence Amid Supreme Court Petition - Daily Tribune",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee credits people with thwarting martial law on second anniversary - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party of Korea Mounts All-Out Offensive to 'Root Out the Insurrection' on Martial Law's Second Anniversary, Targets People Power Party and Cho Hee-dae - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘Day Four of Hunger Strike’: Lee Ki-in Tells People Power Party, “Let’s Fight Together” ... Proposes Blocking Impeachment of Cho Hee-dae - 매일경제",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.0,
+        "deviation": 0.0,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[금/유가] 가상화폐 급락에 금 2주래 최고…공급과잉 우려에 유가 하락 - 뉴스핌",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "호르무즈 긴장에도 국제유가 하락…美 원유 재고 330만배럴 증가 - 글로벌이코노믹",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "유가 3% 안팎 하락…美 원유 생산 사상 최대에 공급 과잉 우려 - 뉴스1",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "국제유가 사흘 만에 하락 전환…정유주보다 항공·석유화학주 유리할까 - 핀포인트뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears - WSJ",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil Falls More Than 2% as U.S. Stockpiles Grow - Crude Oil Prices Today | OilPrice.com",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.5,
+        "deviation": -0.5,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 23,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 18.46,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 3.63,
+          "win_rate_20d": 53.8,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 2.11,
+          "win_rate_20d": 60.0,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
