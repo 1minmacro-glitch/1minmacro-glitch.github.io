@@ -2746,5 +2746,376 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "checked_at_utc": "2026-12-04T23:00:31.236840+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 3.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美트럼프 행정부 보복관세, '310억 달러' 환급 요구 집단소송 직면 - 더구루",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Rhone names first president and apparel faces new tariff woes - Retail Dive",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Trump’s new tariff proposal reignites debate over affordability - The Guilfordian",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Steel Still Faces 50% Duties as Washington's New Tariff Plan Tests the EU-US Deal - Latin Times",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.7,
+        "deviation": 0.3,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "2027년 대만 침공설 '진실의 시간'…전쟁은 임박했나[최종일의 월드 뷰] - 뉴스1",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.5,
+        "deviation": 0.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 10.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "연준 금리 인상 전망 속 해싯의 역발상…“금리 내려야 물가 둔화?”｜Global Money Club - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 11월 고용 예상 밖 감소…연준 금리 인상 셈법 복잡해져 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 고용시장 급랭…연준 FOMC 금리 인상 전망은 유지 - 제민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 11월 고용 '깜짝 감소'…8~9일 연준 금리 인상 경로 안갯속 - 한국일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마 - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준: 견조한 성장세, 추가 금리 인상으로 이어질 수 있어 - 노르데아 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 11월 고용, 예상 밖의 6천 명 감소...공격적 금리 인상 우려 완화 - YTN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 11월 고용 6천명 감소…\"공격적 금리인상 우려는 완화\" - 티제이비",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 달러화: 비농업 고용지표, 연준 금리 인상 기대 뒷받침할 전망 - ING - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "경제학자, 연준 향후 두 차례 금리 인상 전망 - 데일리바이트(DAILY BYTE)",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed seen sticking to rate hike next week - Maryland Daily Record",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike - Global Finance Magazine",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike still on despite November's job loss numbers - Mortgage Professional America",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly - Investor's Business Daily",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.2,
+        "deviation": -1.2,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 15.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[주간정국분석] 12·3 계엄 2년, 조희대 탄핵 공방 격화…김민석 지도부는 징계 갈등 - 강릉뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김태규 “12·3 내란 인정 안 해…민주당 탄핵·예산 삭감 먼저 사과해야” [현장영상] - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[이재윤 칼럼] 12·3 계엄, 빛의 혁명, 대법원장 탄핵 - 영남일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "전한길 『탄핵실록』, 교보문고 정치·사회 분야 주간 베스트셀러 1위 - 프리진뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 내주 조희대 탄핵안 의총 보고…연내 처리 시간표는 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "혁신당, 계엄 2년 맞아 \"해법은 조희대 탄핵·사법 개혁\" - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈, 張·尹에 '계엄 2년' 사과 촉구…\"밖에서 총선 치르면 진짜 분열\" - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"계엄은 큰 잘못…국민이 됐다고 할 때까지 사과해야\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "전국법원장회의 \"부당한 탄핵 단호히 반대\" 이례적 강경입장 - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주 \"법원, 계엄 땐 침묵하더니 탄핵 앞에서 집단행동\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "개혁신당 \"조희대 탄핵은 12·3 계엄 같은 헌법 파괴\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김민석 \"계엄 당시 사법부 대응 부끄러워\"…조희대 탄핵 당위성 강조 - www.hidomin.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘계엄=내란’ 부각하며 ‘曺 탄핵’ 동력 삼으려는 與 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"尹 계엄 진솔하게 사과해야...탄핵 대신 조기퇴진 설득 못해 죄송\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘 '계엄 2년' 당 차원 입장 없어…의원들은 개별 사과 나서 - 경북신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief Judges Oppose Unjust Impeachment Threatening Judicial Independence - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Two Years After Emergency Martial Law… Ruling Party Pushes to Impeach Chief Justice Cho, Opposition Skips Commemorative Ceremony - 뉴스톱",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Pro-impeachment protesters gather outside the Senate on December 4, 2026.\n\nVice President Sara Duterte takes the witness stand to answer allegations of unexplained wealth and discrepancies in her statement of assets, liabilities, and net worth (SALN), covered under the second article of impeachment filed against her. | via Jonathan Cellona, ABS-CBN News - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Estrada impeachment: How a presidency unraveled in 2000 - ditosapilipinas.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Pro-impeachment protesters gather outside the Senate on December 4, 2026.\n\nVice President Sara Duterte takes the witness stand to answer allegations of unexplained wealth and discrepancies in her statement of assets, liabilities, and net worth (SALN), covered under the second article of impeachment filed against her. | via Jonathan Cellona, ABS-CBN News - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party Includes Peru and Pakistan Cases in 260-Page Impeachment Motion Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Akbayan Party-list, ML Party-list, and other groups staged a protest calling for the conviction of Vice President Sara Duterte as she faces Day 49 of her impeachment trial before the Senate Impeachment Court on Friday, December 4, 2026. \n\nJoining the demonstration was Akbayan Rep. Perci Cendaña.\n\nDuterte is expected to take the witness stand to address allegations of unexplained wealth, the sole remaining article of impeachment after prosecutors dropped the other three charges.\n\n📷 PTV\n#AllYouNeedToKnow - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Supporters of Vice President Sara Duterte hold a protest near the Senate on December 4, 2026, as the vice president takes the witness stand to respond to allegations of unexplained wealth under the second article of impeachment filed against her. | via Jonathan Cellona, ABS-CBN News - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Members of Akbayan gathered outside the Senate on Friday, December 4, 2026, holding placards bearing messages such as “Sara Guilty” and “Convict Sara Now” as they called for Vice President Sara Duterte’s conviction in her impeachment trial.\n\nDuterte, meanwhile, appeared before the Senate impeachment court on Friday to take the witness stand in her own defense. (Contributed photos) - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Mindanao leaders rally behind VP Sara Duterte as she testifies at impeachment trial - Mindanao Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Rights watchdog apologizes for recommending protection of Yoon's defense rights during impeachment - 헤럴드경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘Possible chaos!’ Luistro urges SC to rule fast on Sara Duterte’s impeachment petition - Politiko.com.ph",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.0,
+        "deviation": 1.0,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美 원유 생산 최대치 경신 등에 12월3일 국제유가 하락 - 에너지신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[속보] 국제유가, 하락⋯WTI 1.43% ↓ - 이투데이",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "공급 과잉 전망에 유가 하락세 지속…중동 긴장 영향 제한적 - Investing.com 한국어",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 원유생산량 6주연속 최고치…국제유가 하락 - 이투뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "미 원유 재고 330만배럴 증가 … 국제유가 하락 - 세이프머니",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 원유 생산 최고치 경신에 유가 하락...내년 공급 과잉 전망도 부담 - 에너지플랫폼뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil falls after US employment declines, crude inventories build - Reuters",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.5,
+        "deviation": -0.5,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 26,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 21.67,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
