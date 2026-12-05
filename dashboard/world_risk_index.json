@@ -3117,5 +3117,376 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "checked_at_utc": "2026-12-05T23:00:33.716732+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 3.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "트럼프 \"미국에 공장 안 지으면 300% 관세 부과\" - YTN",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "China, US trading partners hit back at Trump’s new tariff plans - The North State Journal",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "Rhone names first president and apparel faces new tariff woes - Retail Dive",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.7,
+        "deviation": 0.3,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "관세는 휴전, 기술은 봉쇄···美中 무역전쟁 자동차로 번졌다 - 서울파이낸스",
+            "direction": "완화",
+            "score": -35
+          },
+          {
+            "title": "전쟁 8일째…이스라엘 전투기 80대 공습에 이란은 유조선 타격 - KBS 뉴스",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.5,
+        "deviation": -0.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 8.1,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도 - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도 - MBC 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\" - YTN",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박 - 문화일보",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "경상수지 흑자 신기록 이어질까… 美 연준 금리 인상도 주목 - 천지일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능성 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 금리 인상 전망, 미 증시 회복세 시험대 - 데일리바이트(DAILY BYTE)",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 11월 고용 부진에 연준 금리 인상 계획 복잡 - 데일리바이트(DAILY BYTE)",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - Nasdaq",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "economists expect another Federal Reserve rate hike - Startup Fortune",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 11.0,
+        "deviation": -2.9,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 15.1,
+        "headline_count": 37,
+        "matched": [
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "MBC 앵커의 일침, “판사들, 왜 계엄 땐 단호한 목소리 안 냈나” - 미디어오늘",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵? 해법은 정치에 있다 - 주간조선",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김태규 “12·3 내란 인정 안 해…민주당 탄핵·예산 삭감 먼저 사과해야” [현장영상] - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 2년...검찰 해체·사법부 갈등 '격랑' - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“탄핵 대응은 같이, 계엄 입장은 따로”…범야권, 더 복잡해진 연대 방정식 [이런정치] - 헤럴드경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[주간정국분석] 12·3 계엄 2년, 조희대 탄핵 공방 격화…김민석 지도부는 징계 갈등 - 강릉뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주 \"법원, 계엄 땐 침묵하더니 탄핵 앞에서 집단행동\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "여, 조희대 탄핵 속도...국힘-개혁신당 \"함께 싸울 것\" - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[전격시사] 비상 계엄 2년, 국민 여론은? (김준일) 계엄 ‘내란 아니다’ 답변 늘어 (신인규) 국민 집단 지성 의미 기려야 (김기흥) 이재명 죄 지우기…생각 달라져 - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[사설] 曺 탄핵 기각되면 헌재가 아니라 민주당이 문닫아야 - 조선일보",
+            "direction": "완화",
+            "score": -20
+          },
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 침묵한 법원 책임\"‥\"탄핵은 집단 광기\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "전국법원장회의 \"부당한 탄핵 단호히 반대\" 이례적 강경입장 - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"무인기 침투는 계엄 명분\"‥윤 항소심도 중형 - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"내란 침묵 책임 묻겠다\" 탄핵안 발의 초읽기‥야당 '반발' - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘 '계엄 2년' 당 차원 입장 없어…의원들은 개별 사과 나서 - 경북신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘, 曺탄핵소추 대응 부심…계파갈등 속 단일대오 동력 우려 - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 내주 조희대 탄핵안 의총 보고…연내 처리 시간표는 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈, 張·尹에 '계엄 2년' 사과 촉구…\"밖에서 총선 치르면 진짜 분열\" - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Nancy Mace calls for impeachment as Washington GOP urges judge’s removal over girls’ sports ruling - Fox News",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief Judges Oppose Unjust Impeachment Threatening Judicial Independence - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Pro-impeachment protesters gather outside the Senate on December 4, 2026. Vice President Sara Duterte takes the witness stand to answer allegations of unexplained wealth and discrepancies in her statement of assets, liabilities, and net worth (SALN), cove - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth - Toronto Star",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Akbayan Party-list, ML Party-list, and other groups staged a protest calling for the conviction of Vice President Sara Duterte as she faces Day 49 of her impeachment trial before the Senate Impeachment Court on Friday, December 4, 2026. Joining the demonstr - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Supporters of Vice President Sara Duterte hold a protest near the Senate on December 4, 2026, as the vice president takes the witness stand to respond to allegations of unexplained wealth under the second article of impeachment filed against her. | via Jonat - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Protesters outside the Senate in Pasay City declare Vice President Sara Z. Duterte \"guilty\" during Day 49 of her impeachment trial on Friday (Dec. 4, 2026). Duterte is testifying on her properties and bank accounts. | PNA photos by Yancy Lim - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Mindanao leaders rally behind VP Sara Duterte as she testifies at impeachment trial - Mindanao Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Estrada impeachment: How a presidency unraveled in 2000 - https://ditosapilipinas.com/",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Fox reports on Trump’s political 'death' with warnings of 'impeachment' - AlterNet",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.1,
+        "deviation": 1.0,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "석유수요 둔화 우려 등에 12월4일 국제유가 하락 - 에너지신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "주유소 기름값 29주 연속 하락…국제유가 반등에 하락세 제동 가능성 - 파이낸셜투데이",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[분석]미국 원유생산·재고 증가, 국제유가에 하락압력 - CNews",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[국제유가] 1.4% 하락…브렌트유, 91.63달러 - 파이낸셜뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 원유 생산 최고치 경신에 유가 하락...내년 공급 과잉 전망도 부담 - 에너지플랫폼뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건 - 글로벌이코노믹",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 24,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 21.67,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
