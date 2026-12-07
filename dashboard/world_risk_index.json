@@ -3798,5 +3798,250 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "checked_at_utc": "2026-12-07T23:00:31.793553+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미국의 ‘과잉생산 관세’ 부과 방안 발표: 주요 내용과 국내기업에 대한 시사점 - 법률신문",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.7,
+        "deviation": -1.9,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 4.4,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" - KB Think",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프 압박·증시 변동성에도…\"연준 연속 금리인상\" 전망 제기 - 조세금융신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프 美 대통령, 연준에 기준금리 대폭 인하 촉구 - VOV World",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "금값, 연준 금리 인상 전망 가를 중요한 한 주 앞두고 상승 모멘텀 확보에 난항 - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금리 인상 확률 94.6%, 연준 결정 앞두고 브로드컴·비트코인에 쏠린 시선 - 마켓잉크",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "오늘의 파운드화: 연준 금리 인상 앞두고 달러 약세에 소폭 상승 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. - The Motley Fool",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Economists: Markets are pricing in multiple Federal Reserve rate hikes in 2027, but a single hike may be the optimal path - Moomoo",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "How will Fed rate hikes impact markets? - UBS",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.8,
+        "deviation": -5.4,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 12.7,
+        "headline_count": 30,
+        "matched": [
+          {
+            "title": "[여론조사 꽃] '계엄엔 침묵, 조희대 탄핵엔 발끈' 법관회의 부적절 '과반 이상' - 굿모닝충청",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'조희대 탄핵 반대' 이기인 단식…여권 \"내란 부정·정치 쇼\" vs 개혁신당 \"법치 수호\" | - 의회신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "내란에 침묵했던 판사들…'조희대 탄핵'은 집단행동 - 세상을 바꾸는 시민언론 민들레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[화요초대석-이정훈] `이재명의 계엄` 마산이 움직였다 - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "차규근 “조희대, 사법독립 짓밟은 계엄에 침묵”…서울중앙지법 1인 시위 - 로리더",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘조희대 탄핵’ 운명의 한주…與, 의총 앞당기고 임시회 요청 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"희대의 유체이탈\"...내일 의총서 탄핵안 보고 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與 \"조희대 탄핵, 재판 독립 침해 아닌 대법원장 책임 묻는 것\" - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "법원 거센 반발에… 與 “조희대 탄핵·사법부 독립은 별개” 공세 [조희대 탄핵 추진 파장] - 세계일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김병주 \"조희대 탄핵, 이재명 탈옥 내란?...국힘·한동훈 궤변, 결국 태생이 내란세력, 없어져야\"[KBC 뉴스메이커] - KBC광주방송",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵, 민주당과 법원 누가 먼저 선 넘을까 - 시사IN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 사과, 필요?\" 묻자...나경원 \"이미 추경호 무죄, 지금은 행동할 때\" - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 대법원장 탄핵소추 정당성 강조…“재판은 법원, 탄핵소추는 국회, - 불탑뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘계엄 2년’ 민주당 딜레마 - 일요시사",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"희대의 유체이탈\"...내일 의총서 탄핵안 보고 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[이슈] '조희대 탄핵' 10일 국회 넘나?…하루 앞당겨 내일 의총, 10일 임시회 개회 - 폴리뉴스 Polinews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "장동혁, '조희대 탄핵 반대' 이기인 단식장 방문…\"함께 싸울 방법 찾겠다\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "US Congressman Al Green holds press conference on articles of impeachment against Trump - Anadolu Ajansı",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Kim Min-seok Takes Aim at Cho Hee-dae: “A Bizarre Case of Out-of-Body Rhetoric ... Impeachment to Proceed Without Faltering” - 매일경제",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.3,
+        "deviation": -1.6,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[금/유가] 공급 과잉 전망에 유가 2% 가까이 하락...금값 2주래 최고서 후퇴 - 뉴스핌",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "국제유가 2%대 하락…중동 유조선 피격에도 공급 과잉 전망 - 뉴스1",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[속보] 국제유가, 2% 하락⋯브렌트유 90달러 밑으로 - 이투데이",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 17,
+    "composite_label": "안전",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 23.26,
+      "regime": "변동성 확대",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
