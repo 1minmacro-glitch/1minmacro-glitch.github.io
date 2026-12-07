@@ -4667,126 +4667,31 @@
   },
   {
     "date": "2026-12-07",
-    "checked_at_utc": "2026-12-07T16:15:26.567349+00:00",
+    "checked_at_utc": "2026-12-07T17:00:25.598130+00:00",
     "threshold": 8.0,
     "hits": [
       {
         "ticker": "3LNI.L",
         "name": "NIO",
-        "latest_vol": 39934,
+        "latest_vol": 35311,
         "avg_vol": 1168,
-        "ratio": 34.2,
-        "price": 0.7398,
+        "ratio": 30.2,
+        "price": 0.738,
         "date": "2026-12-07",
         "followup": {},
-        "resolved": false,
-        "opportunity": {
-          "ticker": "3LNI.L",
-          "fetched_at_utc": "2026-12-07T16:15:24.752238+00:00",
-          "as_of_candle": "2026-12-07",
-          "opportunity_score": 51.79,
-          "components": {
-            "rvol": {
-              "score": 30.0,
-              "ratio": 34.19,
-              "max": 30,
-              "source": "yfinance Volume"
-            },
-            "trend": {
-              "score": 6.25,
-              "max": 25,
-              "source": "yfinance OHLC",
-              "rsi": 30.71,
-              "macd_hist": 0.0055,
-              "price_sma20_gap_pct": -41.84,
-              "high_52w_distance_pct": -97.9
-            },
-            "vol_price_match": {
-              "score": 0.0,
-              "max": 15,
-              "same_day_pct": -6.13,
-              "source": "yfinance OHLCV"
-            },
-            "relative_strength": {
-              "score": null,
-              "max": 15,
-              "source": "yfinance(ETF+benchmark)"
-            },
-            "short_squeeze": {
-              "score": null,
-              "max": 10,
-              "source": "yfinance .info(FINRA 집계)"
-            }
-          },
-          "flags": {
-            "event_distance": null,
-            "regime_vol": {
-              "vix": 23.46,
-              "vix_3mo_avg": 19.06,
-              "regime": "변동성 확대"
-            }
-          }
-        }
+        "resolved": false
       },
       {
         "ticker": "3LDO.L",
         "name": "Diageo",
-        "latest_vol": 14166,
+        "latest_vol": 17452,
         "avg_vol": 1330,
-        "ratio": 10.7,
-        "price": 286.0,
+        "ratio": 13.1,
+        "price": 280.0,
         "date": "2026-12-07",
         "followup": {},
-        "resolved": false,
-        "opportunity": {
-          "ticker": "3LDO.L",
-          "fetched_at_utc": "2026-12-07T16:15:26.002103+00:00",
-          "as_of_candle": "2026-12-07",
-          "opportunity_score": 87.63,
-          "components": {
-            "rvol": {
-              "score": 30.0,
-              "ratio": 10.65,
-              "max": 30,
-              "source": "yfinance Volume"
-            },
-            "trend": {
-              "score": 16.34,
-              "max": 25,
-              "source": "yfinance OHLC",
-              "rsi": 68.45,
-              "macd_hist": 3.1604,
-              "price_sma20_gap_pct": 22.17,
-              "high_52w_distance_pct": -28.5
-            },
-            "vol_price_match": {
-              "score": 15.0,
-              "max": 15,
-              "same_day_pct": 13.49,
-              "source": "yfinance OHLCV"
-            },
-            "relative_strength": {
-              "score": null,
-              "max": 15,
-              "source": "yfinance(ETF+benchmark)"
-            },
-            "short_squeeze": {
-              "score": null,
-              "max": 10,
-              "source": "yfinance .info(FINRA 집계)"
-            }
-          },
-          "flags": {
-            "event_distance": null,
-            "regime_vol": {
-              "vix": 23.46,
-              "vix_3mo_avg": 19.06,
-              "regime": "변동성 확대"
-            }
-          }
-        }
+        "resolved": false
       }
-    ],
-    "source": "realtime_preclose"
+    ]
   }
 ]
