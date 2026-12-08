@@ -4043,5 +4043,331 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "checked_at_utc": "2026-12-08T23:00:33.636078+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Can SBS' New Tariff Decision Strengthen Its Investment Recovery Path? - TradingView",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.5,
+        "deviation": -1.7,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "“전쟁 꾸미려 하나”…트럼프, 퇴임 앞둔 네타냐후 대이란 공습 요청 전화 거절 - www.cn-insight.kr",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.4,
+        "deviation": 0.5,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 5.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 연준의 금리 인상 재개 전망…점도표가 가리킬 2027년 통화긴축과 글로벌 자본의 향방 - 시사프리즘",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준 12월 금리 인상 전망 굳어져…월가 \"시장 긴축 이미 과도\" > 시애틀 뉴스/핫이슈 - SeattleN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "뉴욕증시, 금리 인상 전망에도 기술주 강세에 반등… 나스닥 0.84% 상승 - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 금리 인상 확실… \"채권 투자, 단기채 위주로 해야\" - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street - MarketWatch",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike - CNBC",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.3,
+        "deviation": -4.3,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 17.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "與, ‘조희대 탄핵안’ 이번주 처리 강행 - 동아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與 '조희대 탄핵소추안' 공개…계엄 당시 행보·대법관 제청지연 등 사유 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주, '조희대 탄핵안' 공개‥\"계엄 당시 사법권 수호 안 해\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주, 오늘 대법원장 탄핵소추안 발의…첫 탄핵 사유는 `12·3 계엄 방기` - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'본문 250쪽' 曺탄핵안, 尹·朴대비 6배분량…첫사유는 '계엄방기' - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[사설] \"죽었다 깨어나도 기각 못한다\"던 탄핵안, 너절한 잡동사니뿐 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주당, 조희대 탄핵소추 6가지 사유 보고…계엄 대응·李 파기환송 등 적시 - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주, 조희대 탄핵안 공개…계엄 대응 등 6가지 사유 - BBS",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵안, 첫 사유는 '계엄 비판 안 했다' … 쫓아내려 '아무 말 대찬치' - 뉴데일리",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주당, 조희대 탄핵안 공개…계엄 대응·李 선거법 재판 등 6가지 사유 담겨 - 경북도민일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "두 번의 파면이 세운 '중대한 헌법 위반' 기준, 조희대 탄핵은 충족할까 - OhmyNews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 조희대 탄핵소추안 공개…6대 사유 들여다보니 - 전남일보|진일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[오늘의 1면 사진] 탄핵 사유 조목조목 - 한국일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "초유의 대법원장 탄핵안 내일 발의…與 찝은 첫 사유 ‘계엄 때 부작위’ - 동방일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 조희대 탄핵소추안 의총 보고…계엄 부작위·대선 개입 등 6대 사유 - 아주경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "공개된 '曺탄핵안' 설득력 있나…\"위법 아냐\" vs \"사유로 충분\" - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주당이 쓴 조희대 탄핵안, 본문만 250쪽…朴·尹 6배 분량 - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 조희대 탄핵소추안 의총 보고…계엄 부작위 등 6개 사유 - 이투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "속보) 민주당, 조희대 대법원장 탄핵소추안 공개…비상계엄 대응·재판 절차 등 6가지 사유 제시 - 한국미디어일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "論點｜조희대 \"계엄 대응·행정 사유\"의 법적 쟁점 - OBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Presiding Judge Compares Chief Justice Impeachment to Yushin Prelude - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea’s Ruling Party to File Chief Justice Cho Hee-dae Impeachment Motion Dec. 9, Divided on Timing - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party to Livestream Impeachment Motion Briefing - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea's Democrats Plan Dec. 9 Cho Impeachment Filing, Vote Date Unclear - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Paraguay: thousands protest against President Peña amid impeachment proceedings - lenouvelliste.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party to Livestream Impeachment Bill Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "General Meeting on Chief Justice Cho Impeachment Motion to Be Livestreamed; Vote Expected as Early as This Week - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judge Invokes Yushin Era as Ruling Bloc Pushes Chief Justice Impeachment - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korean Democrats Seek Chief Justice Impeachment as Jang Targets Lee, Han Alleges Presidential Push - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Ruling and Opposition Clash over Impeachment of Cho Hee-dae: \"Collective Action\" vs. \"Judicial Independence\" - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Jeong Jeom-sig: “Democrats’ Severe Groupthink ... Supreme Court Chief Justice Impeachment Train Must Be Stopped” - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party to Livestream Report on Chief Justice Cho's Impeachment Motion: \"Public Will Judge the Grounds\" - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Kim Min-seok Takes Aim at Cho Hee-dae: “A Bizarre Case of Out-of-Body Rhetoric ... Impeachment to Proceed Without Faltering” - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea Judge Says Chief Justice Impeachment Push Contradicts Ruling Party's 1971 Stand - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.1,
+        "deviation": 2.9,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "국제유가, 중동산 원유 공급 차질 우려 등 영향 반등-브렌트유 배럴당 90달러대 돌파 - 포커스온경제",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제유가 4거래일째 하락…中 원유 수입 회복에도 공급 과잉 우려 - 글로벌이코노믹",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "호르무즈 해협 봉쇄 유지에도 국제유가 급락세 이유는 - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "캐나다달러, 유가 하락에 보합…캐나다·미국 금리 결정 주목 - Investing.com 한국어",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "LNG선 피격에도…국제유가 나흘째 하락 이유는 - 한국경제",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "[금/유가] 공급 과잉 전망에 유가 2% 가까이 하락...금값 2주래 최고서 후퇴 - 뉴스핌",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 22,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 21.83,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
