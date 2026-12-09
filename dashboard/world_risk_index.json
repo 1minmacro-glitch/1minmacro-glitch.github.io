@@ -4369,5 +4369,355 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "checked_at_utc": "2026-12-09T23:00:30.741383+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Grupo ICE takes steps to secure power supply and contain tariff hikes in 2027 - BNamericas",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.4,
+        "deviation": -1.6,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 10.6,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25% - 연합뉴스TV",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 금리 0.25%p 인상…내년에도 두 차례 더 올린다 - KBC광주방송",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 기준금리 0.25%p 인상…“내년 인상 2회 전망” - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 - MBC 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 금리 0.25%P 인상···내년 두 차례 추가인상 예고 - 경향신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사 - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 금리 0.25%p 인상…추가 인상도 시사 - 연합뉴스 한민족센터",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[종합2보] 미 연준, 내년 두 차례 추가 금리 인상 시사 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[속보]美연준, 만장일치로 금리 0.25%p 인상…4.00~4.25% - 동아일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 트럼프 압박에도 기준금리 또 인상 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합) - 연합뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, 금리 인상 앞둔 연준 겨냥…\"미국, 세계 최저 금리 돼야\" - 머니투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, 연준 금리 인상에 \"美 경제 죽이려고 해…인하해야\"(상보) - KB Think",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 0.25%p 금리 인상...내년 두 차례 추가 인상 시사 - 오피니언뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages - The Conversation",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Here is how the latest rate hike will impact your money - Reuters",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.0,
+        "deviation": 1.6,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "대법원장 ‘계엄 대응 의무’와 ‘대법 전합 절차’ 탄핵심판 쟁점 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "李 선거법 재판은 빨리 했다고, 한덕수 사건은 늦게 했다고 탄핵 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "범여 5당, 대법원장 탄핵안 발의…비상계엄 대응 등 6가지 사유 - 서울이코노미뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주당이 제시한 조희대 탄핵소추 사유 〈1〉 비상계엄 6시간 동안 대법원은 무엇을 했나 - 전남일보|진일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 미대응이 문제라면 헌재 재판관도 탄핵 대상\"… 격해진 판사들 반발 - 한국일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주, '조희대 탄핵안' 공개‥\"계엄 당시 사법권 수호 안 해\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 6대 탄핵 사유 따져보니…법조계 \"파면 정당화할 중대성 인정 어려워\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "①\"계엄 방어 안해\" ②李 공선법 절차 과속 ③대법관 제청권 장기 불행사 … \"탄핵안을 탄핵할 판\" - 뉴데일리",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김민석 “조희대는 K민주주의의 치욕”…탄핵 추진 공식화 - 일간투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘조희대 탄핵’ 시동 건 민주당…탄핵소추 사유 6가지는? [지금뉴스] - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "曺 탄핵안 방점 이동⋯ ‘李 재판’ 뒤로 빼고 ‘계엄 침묵’ 전면에 - 국민일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 대법원장 탄핵사유 살펴보니... '계엄 부작위'부터 업추비까지 - 법률방송뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與 '조희대 탄핵소추안' 공개…계엄 당시 행보·대법관 제청지연 등 사유 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌정사 두번째 대법원장 탄핵 추진…‘계엄 때 부작위·대법관 심판권 침해’ 인정될까 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 내일 탄핵 표결 추진…헌정사 첫 대법원장 탄핵 심판 초읽기(종합2보) - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주, 오늘 대법원장 탄핵소추안 발의…첫 탄핵 사유는 `12·3 계엄 방기` - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[뉴스분석] 조희대 탄핵안 269쪽 들여다보니…계엄부터 재판 절차·격려금까지 - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장의 ‘비상계엄’ 무대응, 비난할 일인가? - 법률신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'본문 250쪽' 曺탄핵안, 尹·朴대비 6배분량…첫사유는 '계엄방기' - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "When impeachment becomes a weapon - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Sri Lanka, Nepal, Philippines, Hungary: Chief Justice Impeachments in Broken Democracies - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Han Dong-hoon calls judicial self-reflection argument 'historic nonsense,' urges resistance to impeachment - 헤럴드경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment Motion Cites ‘Reversal and Remand of President Lee’s Case’... Legal Community: ‘Passage by the National Assembly Alone Is a Disgrace’ - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Inside Korean ruling party’s impeachment motion against Supreme Court chief justice - Hankyoreh : English Edition",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Regular Session and Filibuster End as Supreme Court Chief Justice Impeachment Nears First-Ever Passage - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party Pushes 33rd Impeachment Motion Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "General Meeting on Chief Justice Cho Impeachment Motion to Be Livestreamed; Vote Expected as Early as This Week - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea’s Ruling Party to File Chief Justice Cho Hee-dae Impeachment Motion Dec. 9, Divided on Timing - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "PPP's Jang visits fasting Reform Party chief, cautious on joint action against impeachment - 헤럴드경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party and Reform Party Urge President Lee to Address Impeachment Motion - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Presiding Judge Compares Chief Justice Impeachment to Yushin Prelude - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party to Livestream Impeachment Bill Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.3,
+        "deviation": 1.7,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "유가 하락…중동 유조선 공격과 공급 과잉 우려 맞서 - Investing.com 한국어",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "中 11월 생산자물가 5.3% 상승⋯유가 하락에 넉 달 만에 둔화 - 포커스온경제",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil falls on larger-than-expected build in US crude stockpiles - Reuters",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 25,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 20.73,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
