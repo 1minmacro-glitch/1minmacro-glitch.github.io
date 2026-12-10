@@ -4719,5 +4719,390 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-11",
+    "checked_at_utc": "2026-12-10T23:00:30.996729+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅 - 연합뉴스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "미 FBI 국장, 트럼프 관세유예 당일 ’고위험 ETF’ 대거 매입 - 연합뉴스TV",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "China and other US trading partners hit back at Trump's new tariff plans - ABC News - Breaking News, Latest News and Videos",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "FBI director Kash Patel bought a leveraged chip fund on Trump's tariff-pause day - Quartz",
+            "direction": "완화",
+            "score": -30
+          }
+        ],
+        "moving_avg_30d": 2.3,
+        "deviation": -2.3,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 11.2,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\" - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망 - 한겨레",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" - YTN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 - MBC 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 내년 최소 두 차례 금리 인상 예고…\"동결 가능성도\"-LS - 머니투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\" - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사 - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반 - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사 - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 기준금리 0.25%p 인상…내년에도 최소 두차례 더 올린다(상보) - 머니투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다” - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "What the Fed rate hike means for credit cards, mortgages and savings - USA Today",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.1,
+        "deviation": 2.1,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[속보]조희대, 탄핵 사유 6개 조목조목 반박…“계엄 때 강경한 성명서 마련해 공표할 준비했다” - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 “탄핵사유 사실과 다르고 부당…계엄 불응 지시했다” - 동아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[전문] 조희대 대법원장, 탄핵 가결 유감…\"비상계엄 당시 사령부 요청 거부 지시\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘가결 직후’ 입 연 조희대…\"계엄 일체 응하지 말라했다\" 반박 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "曺 “탄핵사유 사실과 다르며 부당… 계엄 관련 일체 불응 지시” [헌정사 첫 대법원장 탄핵소추] - 세계일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[지금 한국에서는] 12.3 계엄 2년, 조희대가 탄핵당하여야 하는 6가지 이유 - sundayjournalusa",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "반박 나선 조희대 “계엄 강경 성명 준비, 재판 고려 수위 낮춰” - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "반격 나선 조희대 \"계엄 때 강경한 성명서 준비했다…탄핵 유감\" - 프레시안",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[정치현안] 조희대 대법원장 \"계엄 당시 강경한 성명서 준비했다\" … 탄핵소추 사유 반박 - 인천뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대, 6가지 탄핵사유 조목조목 반박…\"결국 의결돼 유감\" - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "사법부 수장 탄핵 심판대 올린 여당… 조희대 “계엄 당시 요청에 일체 응하지 말 것 지시” - 경인일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 대법원장 탄핵소추안 국회 통과...12·3 비상계엄 당시 사법권 수호 조치 부작위, 대법관 제청권 장기 불행사 등이 사유 - 시사뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'대법원장 탄핵' 사유 6개...'인용 가능성' 법조계 전망은? - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄 반대한 이유로 탄핵도 반대”…정지웅, 與 추진단 사퇴 - 시사저널",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[세상 읽기]계엄과 탄핵의 양비론자들 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 때는 침묵, 탄핵되자 사법 독립…조희대의 자기변호 - 주간경향",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌정사 두번째 대법원장 탄핵 추진…‘계엄 때 부작위·대법관 심판권 침해’ 인정될까 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 대법원장 \"탄핵소추 사유 부당…탄핵심판서 상세히 밝힐 것\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 2000자 반박문… \"계엄사 요청 일체 응하지 말라 지시했다\" - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 “계엄 때 강경한 내용의 성명 마련…해제로 발표 안 해” - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Foreign media focus on judicial independence after Cho's impeachment - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "When impeachment becomes a weapon - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "University of the Philippines College of Law Assistant Professor Michael Tiu Jr. on Thursday (December 10) weighed in on the Supreme Court's decision to deny all petitions challenging the Senate impeachment court's voting threshold.\n\nTiu stated that he disagreed with the conclusion, emphasizing that the Constitution requires two-thirds of all members of the Senate, making 16 votes the proper base for conviction.\n\nHe noted that while the high tribunal sought to settle the matter before the crucial vote to avoid a potential constitutional crisis, the ruling leaves interpretation to the impeachment court, warning that \"in effect, it makes it easier to remove an official.\"\n\n #MichaelTiu #UPCollegeOfLaw #ImpeachmentTrial #SupremeCourtPH #SenatePH #ImpeachmentCourt #ConstitutionPH #JudicialReview #ANC #ANCalerts #DatelinePhilippines #PHNews #PhilippinePolitics #LegalAnalysis #ImpeachmentThreshold - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[Breaking] Cho Hee-dae Says Passage of Impeachment Motion Is Regrettable ... Rebuts Impeachment Grounds Point by Point - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Sri Lanka, Nepal, Philippines, Hungary: Chief Justice Impeachments in Broken Democracies - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief Justice Impeachment May Spark Conservative Unity, People Power Party Launches Public Opinion Push and Protests - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment Resolution Delivered to Chief Justice Cho Hee-dae... Duties Suspended - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief Justice Faces Historic Impeachment in South Korea - News of Bahrain",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief Justice Cho Hee-dae: “Treating Trial Procedures as Grounds for Impeachment Infringes on Judicial Independence” - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The Republic of Impeachment: Can South Korea Continue Down This Path? - 브레이크뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party Files 33rd Impeachment Motion Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[Breaking] South Korea's Constitutional Court Receives Impeachment Resolution, Begins Trial Against Chief Justice Cho - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party and Reform Party Urge President Lee to Address Impeachment Motion - 조선일보",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.5,
+        "deviation": 2.0,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "美11월 소비자물가, 유가 하락에 오름세 꺾여…전월 대비 0.1%↓(종합) - 연합뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "해운사 머스크, 유가 하락에도 내년 1분기까지 연료비 부담 전망 - 글로벌이코노믹",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "미국 11월 CPI, 유가 진정에 하락…추가 긴축 가능성 여전 - 블로터",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "트럼프, 걸프 동맹 이란 봉쇄 지지…유가 $86로 하락 - BeInCrypto",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "북극항로, 연료비 5.5% 절감…유가 안정시 21% 절감 기대 - 연합인포맥스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 원유재고 증가 등에 12월9일 국제유가 하락 - 에너지신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "미국 원유재고 증가·연준 금리 인상에 국제유가 하락 - 에너지플랫폼뉴스",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 25,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 26.23,
+      "regime": "변동성 확대",
+      "tickers": {
+        "SOXL": {
+          "band": "25-30 경계",
+          "fwd_20d_mean": 14.01,
+          "win_rate_20d": 65.1,
+          "n_independent_episodes": 76,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "25-30 경계",
+          "fwd_20d_mean": 5.94,
+          "win_rate_20d": 62.8,
+          "n_independent_episodes": 76,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
