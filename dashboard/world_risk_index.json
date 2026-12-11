@@ -5104,5 +5104,411 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "checked_at_utc": "2026-12-11T23:00:30.974116+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 3.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나 - 연합뉴스",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 보조 맞추나 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "美민주당, 트럼프 관세 손본다…\"관세 철회 및 트럼프 권한 축소 추진\" - 뉴스1",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "영국, 중국산 전기차 관세 인상 검토… EU의 '메이드 인 유럽' 참여 위한 포석 - 뉴스핌",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "관세 폭탄·자국 우선주의까지…손 놓은 정부 속 현대차 전략 '대해부' - 파이낸셜포스트",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.1,
+        "deviation": 0.9,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미 중재로 우크라전 역대 최대 포로 교환…연말·정교회 성탄절 일시 휴전도 추진 - VOA 한국어 홈페이지",
+            "direction": "완화",
+            "score": -35
+          }
+        ],
+        "moving_avg_30d": 0.4,
+        "deviation": -0.4,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 12.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "\"연준이 강세장 죽인다\"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주] - 머니투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "월가 전문가 \"美 실질금리 지나치게 높아…연준 금리 인상은 정책 실수\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "AI 우려·연준 금리 인상 전망에 글로벌 주식 펀드 자금 유출 재개 - TradingView",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 연준, 1월 금리 인상 확률 70% 육박…월가 긴축 장기화에 초긴장 - 제민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\" - 대한민국 정책브리핑",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "굴스비 \"금리 인상 지지…연준 대응 이미 늦었을 수도\" - 블루밍비트",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "블랙록 CIO \"연준 금리 인상, AI 투자 못 식히고 서민만 압박\" - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 증시, 연준의 추가 금리 인상 두 차례 견딜까…UBS 분석 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, 연준 금리인상 맹비난… “강한 미국 경제 죽이려 해” 워시 의장까지 직격 - 이로운넷",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다” - KBS 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "캐나다달러, 20개월 만의 최저치 부근…연준 추가 금리 인상 전망에 달러 강세 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 금리 0.25%p 인상...연준 의장 \"트럼프와 소통 즐거워\" - YTN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "What the Fed rate hike means for credit cards, mortgages and savings - USA Today",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike will hit those with credit card debt hardest - ABC13 Houston",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - CFO Dive",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.2,
+        "deviation": 3.3,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "대법원장 탄핵 사유 6가지?...여전히 논쟁 중 - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "반박 나선 조희대 “계엄 강경 성명 준비, 재판 고려 수위 낮춰” - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘조희대 탄핵사유’ 부작위, 격려금…헌재도 자유롭지 않다 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 “탄핵사유 사실과 다르고 부당…계엄 불응 지시했다” - 동아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[속보]조희대, 탄핵 사유 6개 조목조목 반박…“계엄 때 강경한 성명서 마련해 공표할 준비했다” - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "민주주의 짓밟은 12·10 탄핵 폭거… 12·3 계엄 못지않다[사설] - 문화일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"대법원장 탄핵 권한이 헌법에 있다고? 尹도 계엄 권한 있었다\" - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "서울대 학생 “12·3 비상계엄 당시 대법원장은 무엇을 했는가” 탄핵 찬성 글 올려 - 정경시사 FOCUS",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "서용주 “조희대, 탄핵 스스로 자초…계엄 때 침묵하더니 자기 탄핵엔 구구절절” - 평화나무",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[전문] 조희대 대법원장, 탄핵 가결 유감…\"비상계엄 당시 사령부 요청 거부 지시\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌정사 불행 曺 대법원장 탄핵소추...사법부, 尹 비상계엄 부작위가 원인 - 공정뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"곧 사법부 탄핵\"…2년 전 담화, 조희대 직무정지로 현실화 [영상] - 한국경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 “국회 다수당 탄핵 권한 있다? 尹도 계엄 권한 있었다” - 문화일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[세상 읽기]계엄과 탄핵의 양비론자들 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "나라가 어수선할수록 로또를 산다?…계엄·탄핵 때 드러난 소비의 역설 - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전 비상계엄 규탄했던 동아대 총학생회, 이번엔 대법원장 탄핵 규탄…‘올해의 사자성어’ 4개로 범 여권 비판 - 문화일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 때는 침묵, 탄핵되자 사법 독립…조희대의 자기변호 - 주간경향",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘가결 직후’ 입 연 조희대…\"계엄 일체 응하지 말라했다\" 반박 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론 - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 2000자 반박문… \"계엄사 요청 일체 응하지 말라 지시했다\" - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[Editorial] Unprecedented impeachment of chief justice marks a sad day for Korea - Hankyoreh : English Edition",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Foreign media focus on judicial independence after Cho's impeachment - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Ruling Party's Approval Rating Falls Amid Cho Hee-dae Impeachment Push and Han Jun-ho Controversies... What Challenges Remain? - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "PPP to Focus on On-Site Lawmaker Meetings Opposing Chief Justice Impeachment, Bans Overseas Travel - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Conservatives return to Seoul streets after top justice impeachment - Aju Press",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party Urges Swift Dismissal of Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Korea's opposition takes chief justice impeachment battle to foreign press - The Korea Herald",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Democratic Party Files 33rd Impeachment Motion Against Chief Justice Jo Hee-de - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "University of the Philippines College of Law Assistant Professor Michael Tiu Jr. on Thursday (December 10) weighed in on the Supreme Court's decision to deny all petitions challenging the Senate impeachment court's voting threshold.\n\nTiu stated that he disagreed with the conclusion, emphasizing that the Constitution requires two-thirds of all members of the Senate, making 16 votes the proper base for conviction.\n\nHe noted that while the high tribunal sought to settle the matter before the crucial vote to avoid a potential constitutional crisis, the ruling leaves interpretation to the impeachment court, warning that \"in effect, it makes it easier to remove an official.\"\n\n #MichaelTiu #UPCollegeOfLaw #ImpeachmentTrial #SupremeCourtPH #SenatePH #ImpeachmentCourt #ConstitutionPH #JudicialReview #ANC #ANCalerts #DatelinePhilippines #PHNews #PhilippinePolitics #LegalAnalysis #ImpeachmentThreshold - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "People Power Party Bans Overseas Trips, Focuses on Campaign Against Chief Justice Impeachment - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[Breaking] Cho Hee-dae Says Passage of Impeachment Motion Is Regrettable ... Rebuts Impeachment Grounds Point by Point - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Historic impeachment bid against Korea’s chief justice threatens deeper political chill - Hankyoreh : English Edition",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.6,
+        "deviation": 1.4,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil Prices Fall To Four-Month Lows On Israel, Iran News, Inventory Rebound - Investor's Business Daily",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 28,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 23.25,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
