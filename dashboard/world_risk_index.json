@@ -5906,5 +5906,371 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "checked_at_utc": "2026-12-13T23:00:31.695452+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "35% 관세 폭탄 피하려 빗장 푼 베트남, 미국산 공산품 관세 0% 승부수 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "트럼프-또럼, G20서 무역협정 서명 초읽기...'최대 35% 관세 폭탄' 풀리나 - 아세안데일리 뉴스",
+            "direction": "악화",
+            "score": 30
+          },
+          {
+            "title": "베트남, 모든 美 공산품에 관세 0% 적용… G20서 무역합의 체결 - Chosunbiz",
+            "direction": "완화",
+            "score": -30
+          }
+        ],
+        "moving_avg_30d": 2.0,
+        "deviation": -1.2,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "전쟁에 아들 잃은 시온주의자, 총리 취임 이틀 만에 가자 공습 - 경향신문",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": 0.6,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 8.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "트럼프 \"연준 금리인상이 시장 죽이고 있다\"… 주가 하락은 중간선거 탓 - CEO Economy",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 시사 - https://www.thedailyeconomy.kr/",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스가 본 미국 5년물 국채, 금리 인상에도 주식의 완충재가 될까 - 네이버 프리미엄콘텐츠",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 이어 유럽·영국·일본도 금리 인상 예고…세계경제 다시 긴축의 시대로 - 지이코노미",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "\"뉴욕 강세장 끝물 조짐…연준, 성장 둔화기 금리인상 딜레마\" - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도 - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준 당국자들, 인플레 경계 지속…추가 금리인상 필요성 제기 - 블로터",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "“읽고 지웠다”… 트럼프 ‘금리 인하’ 이메일 무시한 연준 이사 - 문화일보",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - The Motley Fool",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The latest Fed rate hike will hit these consumers hardest - Hays Post",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "This Fed Rate Hike May Be A Policy Mistake - Seeking Alpha",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed rate hike could benefit savers but raise credit card costs - WTOP News",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "What the Fed rate hike means for credit cards, mortgages and savings - New Hampshire Union Leader",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.3,
+        "deviation": -0.5,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "尹계엄도 曺탄핵도 반대…대학가, 2년 만에 다시 권력에 '헌법'을 묻다 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 반대\" 외쳤던 대학생들 \"탄핵 반대\"… 로스쿨도 25곳 공동 성명 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'尹계엄 반대' 외쳤던 대학가… 이번엔 '曺탄핵 규탄' 외친다 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄 위헌, 연락관 파견 말라”…12월 3일, 그날의 조희대 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대(종합) - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘 “대법원장 탄핵, 국제사회도 우려”…민주 “외신은 ‘윤석열 계엄’ 지적” - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[이종근의 좌충우돌]대법원장 탄핵 반대하면 극우인가, 역시 386 답다 - 매일산업뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "울산 찾은 국힘 \"탄핵은 독재\"‥민주 \"계엄이 독재\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전 계엄 규탄했던 대학생들도 “대법원장 탄핵 반대”···대학가 전국 차원 공동행동 추진 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[속보]12·3 비상계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대 - KBC광주방송",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 비판했던 대학생들…이번엔 ’탄핵 반대’ 시국선언 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전 계엄 규탄했던 대학생들, 이번엔 대법원장 탄핵 반대…\"삼권분립 지켜야\" - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 반대 앞장섰던 대학가, 이번엔 대법원장 탄핵 규탄 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘 \"탄핵으로 나라 위상 추락\"‥민주 \"계엄이나 사과해\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "野 “’탄핵으로 국제위상 추락“…與 “계엄 사과나 하라“ - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 반대 성명 발표했던 대학생들, 대법원장 탄핵에도 규탄 성명 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "울산 찾은 국민의힘 \"탄핵은 독재\"‥민주 \"계엄이 독재\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 규탄한 청년 실용세대, 이번엔 탄핵 규탄 - 국민일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전 계엄 반대했던 청년층, 이번엔 조희대 탄핵 규탄 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Public Defense Rallies Behind Nominee Han Jun-ho Amid Fears of 'Tsunami' Compounded by Chief Justice Impeachment - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief justice impeachment is about individual wrongdoing, not judiciary: liberal parties - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Iranian Parliament Rejects Impeachment of Labor Minister Ahmad Meydari: how 19 outlets framed it - NewsCord",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "College students rise up against chief justice's impeachment - Yonhap News Agency",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "University campus protests spread following impeachment of Chief Justice Cho Hee-dae - 재경일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Iran’s Regime Faces Expanding Student Protests, Presidential Impeachment Threat and Deepening Fuel Crisis - National Council of Resistance of Iran - NCRI",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Heads to U.S. for G20 Without Foreign Minister as Cho Impeachment Fallout Stalls Confirmation Hearings - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Debate over 'Impeachment of Chief Justice' at Korea University... Some Posters Damaged - 아시아경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Seoul mayor urges president to answer campus opposition to chief justice's impeachment - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'Catalyst for Impeachment Push Against Cho': Han Duck-soo Insurrection Retrial on Remand Begins... Coupang CFS 'Unpaid Severance' First-Instance Ruling Also Due [This Week's Court Schedule] - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Oh Se-hoon: \"Chief Justice Impeachment Is De Facto Insurrection... Beginning of Lee Jae-myung Administration's Fall\" - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "105 Universities Issue Statements on the Political Situation Over Chief Justice Impeachment Motion... SNU Student Council Also Voices “Deep Concern” [Unprecedented Impeachment of a Chief Justice] - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea’s First-Ever Impeachment Trial of a Chief Justice... Will the Constitutional Court Rule Before Cho Hee-dae’s Mandatory Retirement? - 매일경제",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.8,
+        "deviation": 1.7,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "국제유가 하락에도 경유값 강세⋯ 석유제품 시장 ‘온도차’ - 브릿지경제",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\" - 머니투데이",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "이란 전쟁 완화 기대감에 12월11일 국제유가 하락 - 에너지신문",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop - Yahoo Finance",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil Prices Fall as Market Awaits Possible US-Iran Ceasefire Deal - EnergyNow.com",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.2,
+        "deviation": -0.2,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 25,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 23.25,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
