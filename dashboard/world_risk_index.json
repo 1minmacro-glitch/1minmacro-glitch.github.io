@@ -6272,5 +6272,346 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "checked_at_utc": "2026-12-14T23:00:33.431887+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[G20 정상회의] 트럼프發 관세 전쟁에 세계경제 긴장 고조…한국도 25% 관세 인상 위험 - SDG뉴스",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 2.0,
+        "deviation": -1.2,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "G20서 우크라 침공 정당화한 푸틴… 유럽 정상들 \"당장 전쟁 끝내라\" - 한국일보",
+            "direction": "악화",
+            "score": 35
+          },
+          {
+            "title": "G20 정상회의 개막… 미중 무역전쟁 휴전 연장 주목 - 세계일보",
+            "direction": "완화",
+            "score": -35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 9.4,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) - 연합인포맥스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "트럼프, 또 금리 인하 압박…연준, 제대로 일 안 하고 있어 - SBS Biz",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "美 연준, 3개월 만에 금리 인상… 한미 금리차 1%p로 확대 - 금강일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합) - 연합뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준 내년 추가 금리 인상 시사, 국내 증시 영향은 - 이코리아",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[뉴욕 코인시황/마감] 연준 금리 인상 여파에 현금 선호…비트코인 2.95% 하락 - 블록미디어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 금리인상 12월 넘길 수도 - BeInCrypto",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려 - 메트로신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금리 올랐는데 은행주는 왜 내렸나…연준 긴축 우려·주담대 규제 '이중 악재' - 뉴스퀘스트",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\" | - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "How will Fed rate hikes impact markets? - UBS",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation - CNBC",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Huntington Bank: Recapping Federal Reserve’s Rate Hike - RVBusiness",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Federal Reserve: Rate hikes seen in January and March - Deutsche Bank - FXStreet",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Small Rate Hike, Mountain of Uncertainty - Palisadian-Post",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "January and March: Deutsche Bank expects Federal Reserve rate hikes - www.tmgm.com",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices - Bloomberg",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.3,
+        "deviation": 0.1,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 13.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "‘조희대 탄핵’에 법학 교수들도 나섰다…“계엄도 탄핵도 헌법 준수해야” - 시사저널",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'尹계엄 반대' 외쳤던 대학가… 이번엔 '曺탄핵 규탄' 외친다 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 당시 조희대 대응 적절했나…헌재 탄핵심판 본격화 - 투데이신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄과 달라도 권력 과잉 행사는 문제”…내란에 맞선 청년들이 본 ‘조희대 탄핵' - 한겨레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌재 판례 보면… 탄핵 사유 6개 모두 ‘파면할 중대 위반’ 해당 안돼 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 때 대학생 성명 공유한 李, '曺 탄핵 규탄'은 외면 … 국힘 \"비겁한 침묵\" - 뉴데일리",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "현직 부장판사 \"계엄 당시 사법부 소극대응 송구‥국민들께서 법원 지켜달라\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[속보] 법학교수도 집단성명 \"한덕수 재판 뒤 탄핵 추진, 정당한 비판 넘었다\" - 프레시안",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[사설] 계엄 규탄에서 이젠 탄핵 성토로…역풍 거센 대법원장 탄핵 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘 박정하 \"조희대 탄핵, 총없는 계엄... 의원직 총사퇴 결기라도 보여야\" - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[김시욱의 따따부따] 사법 리스크가 삼킨 정치, 계엄에서 대법원장 탄핵까지 - 경북일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "박정하 \"曺탄핵, 총만 안 든 계엄…의원직 총사퇴 결기 보이자\" - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고교생들도 동참했다... ‘탄핵 반대’ 시국선언 확산 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"계엄 반대\" 외쳤던 대학생들 \"탄핵 반대\"… 로스쿨도 25곳 공동 성명 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“계엄 반대 마음”, “성명 출첵 안 돼”…‘만인만색’ 대자보 - 국민일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "尹계엄도 曺탄핵도 반대…대학가, 2년 만에 다시 권력에 '헌법'을 묻다 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"조희대 탄핵말곤 답없다\"... 서울대에서 열린 시국선언 - OhmyNews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조갑제 \"장동혁, 조희대 탄핵·대학생 행동에 발언권 사라져…싸울 줄 아는 지도부 새로 구성해야\" - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "박정하 \"총만 안들었지 계엄\" vs. 박지원 \"조희대는 범죄자\" [앵커리포트] - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judicial Crisis and Impeachment: The Parallels Between 1971 and 2026 - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment of South Korean Chief Justice Triggers Nationwide Protests - Asia Sentinel",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "College students rise up against chief justice's impeachment - The Korea Herald",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Jo impeachment tests ruling party's appeal to young voters - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "At Seoul National University, Declaration on Current Affairs Backs Cho Hee-dae’s Impeachment ... “A Legitimate Check Under the Principle of Separation of Powers” - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Chief justice impeachment is about individual wrongdoing, not judiciary: liberal parties - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Public Defense Rallies Behind Nominee Han Jun-ho Amid Fears of 'Tsunami' Compounded by Chief Justice Impeachment - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Seoul mayor urges president to answer campus opposition to chief justice's impeachment - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.9,
+        "deviation": -1.4,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "국제유가, 원유공급 차질 우려 등 영향 4거래일만 반등 - 포커스온경제",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "11월 수출입 물가, 국제유가 하락 영향에 소폭 하락 - MBC 뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "'국제유가 하락' 11월 수입물가 4.1%↓…수출물량 증가율은 ‘역대 최고’ - 글로벌이코노믹",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "11월 수출물가 1.5% ↓…“환율 상승에도 국제유가 하락 영향” - KBS 뉴스",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.2,
+        "deviation": -0.2,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 22,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 24.61,
+      "regime": "변동성 확대",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
