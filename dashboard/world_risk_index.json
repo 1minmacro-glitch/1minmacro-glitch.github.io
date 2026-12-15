@@ -6613,5 +6613,416 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "checked_at_utc": "2026-12-15T23:00:33.161165+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "李대통령 \"멕시코에 韓 화장품 관세면제 요청…흔쾌히 약속받아\" - 연합뉴스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "K뷰티 세일즈 나선 李대통령…멕시코에 관세 면제·쿼터 요청 - 연합인포맥스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "李대통령, 멕시코에 韓 화장품 관세 면제 요청…\"셰인바움 흔쾌히 약속\" - 뉴스1",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "이 대통령 \"멕시코 대통령, 韓 화장품 관세 면제 부탁에 '그렇게 해보겠다' 약속\" - 뉴시스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "이 대통령, 캐나다에 한국 철강 추가 관세 면제 확대 요청 - MBC 뉴스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "李대통령, 캐나다 총리에 철강관세 면제 확대 요청…AI·핵심광물 협력도 강화 - 연합인포맥스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "李대통령, 카니 캐나다 총리와 정상회담…\"철강 관세 면제 대상 확대해 달라\" 요청 - 뉴스핌",
+            "direction": "완화",
+            "score": -30
+          }
+        ],
+        "moving_avg_30d": 1.9,
+        "deviation": -1.9,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "젤렌스키 \"성탄·새해 휴전 합의‥전쟁 바라지 않아\" - MBC 뉴스",
+            "direction": "완화",
+            "score": -35
+          },
+          {
+            "title": "젤렌스키 \"성탄·새해 일시 휴전…전쟁 재개 바라지 않아\" - JTBC",
+            "direction": "완화",
+            "score": -35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 11.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "연준 윌리엄스 “인플레이션 억제 위해 추가 금리 인상 필요” - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[속보]뉴욕증시 하락…연준 추가 금리인상·AI 투자 부담에 다우 1.2%↓ - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "뉴욕 연은 총재 \"내년 추가 금리 인상 필요\"... AI 열풍 탓 - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 금리인상 12월 넘길 수도 - BeInCrypto",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "AI 의심·금리 인상 우려...장중 한때 5천선 붕괴 - YTN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[김대호 진단] PPI 물가 너 마저... 또 FOMC 금리인상? - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 생산자물가 0.1% 하락에도 물가 압력 여전…AI 부품값 급등, 연준 추가 금리 인상 관측 - 아시아투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "S&P500 하락에 美 단기 국채 강세…1월 금리 인상 전망은 여전｜Global Money Club - 중앙일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 달러화 21개월 만에 최고치…연준 추가 금리 인상 전망·AI 불안 영향 - 강원도민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "트럼프 G20서 \"연준, 제대로 된 일 하지 않아…금리 인하해야\"(상보) | - 연합인포맥스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "뉴욕 연은 총재 \"물가 여전히 너무 높아…내년 추가 금리인상 필요\" - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "암호화폐 시장 덮친 '긴축의 악몽'…금리 인상 확률 83%에 극단적 공포까지 - 코인리더스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\" - 연합뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "How will Fed rate hikes impact markets? - UBS",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.3,
+        "deviation": 2.6,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 16.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[강윤경 칼럼] 경고성 계엄, 징계성 탄핵 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵 반대에 계엄 옹호·윤석열 귀환 예언 - 뉴스앤조이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘조희대 탄핵’에 법학 교수들도 나섰다…“계엄도 탄핵도 헌법 준수해야” - 시사저널",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘내란의 밤’ 조희대 행적, 탄핵심판서 다시 다투나 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄엔 침묵 탄핵엔 미리 변명...후안무치 조희대 탄핵의 이유 - 국민뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵, 여야 功守 바뀐 '尹계엄' 데자뷔 - 자유일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고대생 698명 '曺 탄핵 규탄' 서명…계엄 후 2년 만의 학생총회 추진 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵소추단 10명 확정…서영교 \"계엄 당일 행적 밝힐 것\" - 월요신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 당시 조희대 대응 적절했나…헌재 탄핵심판 본격화 - 투데이신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'尹계엄 반대' 외쳤던 대학가… 이번엔 '曺탄핵 규탄' 외친다 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"12.3 비상계엄은 내란·폭동\" 대법관 입으로 못 박았다 [현장영상] - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與 외신 간담회...\"조희대 탄핵은 사법부 독립 훼손 아닌 헌법 책무 묻는 것\" - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "헌재 판례 보면… 탄핵 사유 6개 모두 ‘파면할 중대 위반’ 해당 안돼 - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "與, 외신 간담회서 '曺 탄핵' 여론전…\"정치적 의도 없어\" - 신아일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "국힘, ‘조희대·한준호’ 앞세워 대국민 여론전…“계엄 성찰 없는 투쟁, 민심잡기 한계” 의견도 - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "현직 부장판사 \"계엄 당시 사법부 소극대응 송구‥국민들께서 법원 지켜달라\" - MBC 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상” - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[현장] 탄핵에 갈라진 고려대 시국선언…같은 구호 다른 주장 - 에너지경제신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 때 대학생 성명 공유한 李, '曺 탄핵 규탄'은 외면 … 국힘 \"비겁한 침묵\" - 뉴데일리",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대학가 시국선언에, 김민석 “주의깊게 보고 있어···탄핵, 조희대 비위 때문 알려야” - 주간경향",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Weaponizing Constitutionalism: Judicial Retaliation, Court-Packing, and Intra-Party Populism in Post-Impeachment South Korea - www.iconnectblog.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Why the DP is losing the public on impeachment - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judicial Crisis and Impeachment: The Parallels Between 1971 and 2026 - news.sbs.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "PPP takes Jo impeachment fight to commuters - Aju Press",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Ruling Party Scrambles to Build Public Case for Impeachment - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment of South Korean Chief Justice Triggers Nationwide Protests - Asia Sentinel",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "DP tells foreign correspondents that chief justice impeachment will 'protect separation of powers' - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Ruling Party on High Alert Amid Fallout from Cho Hee-dae Impeachment... Launches Domestic and International Push to Win Over Public Opinion - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Jo impeachment tests ruling party's appeal to young voters - The Korea Times",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "College students demand, \"Reveal the judgment and meeting minutes to clarify the grounds for impeachment\"…Asked whether they would accept the Constitutional Court's decision - 뉴스웍스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Constitutional Court to Proceed With Chief Justice Jo Impeachment Trial Similar to Past Cases - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“Persuading Young People”: Ruling Party Moves to Head Off Impeachment Backlash... Opposition Goes All Out on “Street-Level Public Opinion Campaign” - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.8,
+        "deviation": 1.2,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[속보] 국제유가, 하락⋯WTI 1.86%↓ - 이투데이",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "유가 1.9% 하락…사우디 10% 감산에도 공급 과잉 우려 - 뉴스1",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "차익실현? 원유 인버스 ETN 팔아치운 개미…유가 추가하락 전망 - 연합뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - CNBC",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.2,
+        "deviation": -0.2,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 26,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 25.4,
+      "regime": "변동성 확대",
+      "tickers": {
+        "SOXL": {
+          "band": "25-30 경계",
+          "fwd_20d_mean": 14.01,
+          "win_rate_20d": 65.1,
+          "n_independent_episodes": 76,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "25-30 경계",
+          "fwd_20d_mean": 5.94,
+          "win_rate_20d": 62.8,
+          "n_independent_episodes": 76,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
