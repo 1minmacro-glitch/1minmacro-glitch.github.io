@@ -7024,5 +7024,380 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "checked_at_utc": "2026-12-16T23:00:30.742478+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "Israel Diamond Exchange Urges New Prime Minister to Seek US Tariff Exemption - Rapaport",
+            "direction": "완화",
+            "score": -30
+          }
+        ],
+        "moving_avg_30d": 1.8,
+        "deviation": -1.8,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 20.0,
+        "headline_count": 20,
+        "matched": [
+          {
+            "title": "연준 금리 인상 가능성에 캐나다 국채 금리 상승…자금은 주식으로 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "보우먼 연준 부의장 \"물가 안정 최우선…금리 인상은 점진적으로\" - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨 - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 전망 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "베선트 美 재무 \"연준, 백미러만 보며 과잉 긴축…증시 하락 부추겨\" - 머니투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "보먼 연준 부의장, 금리 인상 지지⋯유가·AI 투자 주시 - 블록미디어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스, 美연준 금리인상 종료 시점 전망 내년 3월→1월로 당겨 - 베타뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금값 0.6% 하락, 시장, 연준 금리 인상 기대 반영 - IDNFinancials",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스, 美 마지막 금리 인상 전망 3월서 1월로 앞당겨 - 글로벌이코노믹",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경 - 연합뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제 금값, 美 금리 인상 전망에 급락⋯금 선물 2.7%↓ - 이투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스, 연준 마지막 금리인상 시점 내년 3월→1월 앞당겨 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "골드만삭스, 美 금리인상 종료 시점 3월→1월로 앞당겼다 - 전남일보|진일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "뉴욕｜골드만, 연준 마지막 금리 인상 1월로 앞당겨 - OBC 뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 보먼, 지난주 금리 인상 지지…내년 인하에는 확답 피해 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.4,
+        "deviation": 10.6,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 18.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "‘조희대 탄핵 규탄’…고려대, 계엄 2년 만에 학생총회 소집 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고려대, ‘조희대 탄핵 규탄’ 학생총회 소집…계엄 이후 2년 만 - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년전 '계엄 규탄' 고대생들, 오늘은 '대법원장 탄핵안 규탄' 모인다…학생총회 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "금태섭 \"'경고용 계엄'이라는 尹이나 '단합대회용 탄핵'이라는 鄭이나\" - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고대생들, 계엄 2년 만에 광장으로…'대법원장 탄핵 규탄' 학생총회 소집 - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "정점식 \"계엄날 조희대 부작위 책임 물으려면 문형배도 똑같이 물어야\" - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "두차례 특검 철저 수사에도 혐의 없다고 했는데…조희대 탄핵 사유될까 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상” - 경향신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "전북지역 9개 대학 민주동문회 \"계엄 때 침묵하던 사법부, 자신들 지위 흔들리자 집단행동\" - 프레시안",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[세나정] 하헌기 “조희대 사퇴 옳지만, 탄핵은 정치적 자해” - 주간조선",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "비상계엄 이후 2년만…고려대 학생총회 소집 - 채널A",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "정점식 “조희대에 계엄 부작위 책임 묻는다면 문형배도 예외 없어야” - 서울일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[강윤경 칼럼] 경고성 계엄, 징계성 탄핵 - 부산일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전 계엄 규탄했던 대학생들, 이번엔 대법원장 탄핵 반대…\"삼권분립 지켜야\" - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 이후 2년 만에…고려대, '대법원장 탄핵 규탄' 논의 학생총회 소집 - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고려대, 계엄 이후 2년 만에 학생총회 소집… 대법원장 탄핵 규탄 논의 - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵 반대에 계엄 옹호·윤석열 귀환 예언 - 뉴스앤조이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "경남 대학생들도 ‘조희대 탄핵 찬성’ 시국선언…총학 반대 성명 반박 - 경남도민일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Rappler. . Prosecution: Sara Duterte’s explanations in impeachment trial ‘ampaw’ | The wRap\n\nHere are today's headlines – the latest news in the Philippines and around the world:\n\n* Luistro compares Sara Duterte to ampaw: Hard on the outside, hollow on the inside \n* Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte \n* Sara Duterte challenges SC ruling on impeachment conviction threshold \n* Claims of vote-buying, political pressure intensify ahead of Sara trial verdict \n* Romblon mass sea turtle deaths are 'a national crisis.' What's being done?\n\n https://www.rappler.com/video/daily-wrap/december-16-2026/ - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Weaponizing Constitutionalism: Judicial Retaliation, Court-Packing, and Intra-Party Populism in Post-Impeachment South Korea - www.iconnectblog.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The 'Equality Before the Law' Tie Draws Attention Again Amid Impeachment Crisis - 아시아경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Students Say Democratic Party Ignored Democratic Procedure in Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Impeachment is accountability, not a crisis – governance scholar - Daily Guardian",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Today’s headlines: Sara Duterte impeachment, dead sea turtles | The wRap | December 18, 2026\n\nhttps://www.rappler.com/video/daily-wrap/december-16-2026/ - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Why the DP is losing the public on impeachment - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“I Reflect on My Actions”: Korea University Students Head to the Plaza Two Years After Martial Law, Call a Student Assembly to Condemn the Chief Justice’s Impeachment - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judicial Independence Is Not Impunity: The Impeachment of South Korea’s Chief Justice Cho Hee-dae - CounterPunch.org",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2030 Generation's Quiet Anger Boils Over Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Jung Chung-rae Says Chief Justice Impeachment Needed to Rally Party - Seoul Economic Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "South Korea's People Power Party Calls Six Impeachment Grounds False in 268-Page Report - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "DP tells foreign correspondents that chief justice impeachment will 'protect separation of powers' - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“Rule of Law Undermined, People Disregarded” ... South Korea’s Largest Women’s Group Announces Collective Action Opposing Cho Hee-dae’s Impeachment - 파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘PURO DRAMA’\n\nHouse prosecutor Chel Diokno said the “plot twist” in the defense’s “telenovela,” referring to Vice President Sara Duterte’s impeachment proceedings, was its attempt to portray all errors in Duterte’s SALN as mere “honest mistakes.”\n\nDiokno pointed out that Duterte repeatedly denied having knowledge of millions in allegedly undeclared wealth and deposits in their accounts, instead shifting the blame to her husband, lawyer Mans Carpio, and father, former president Rodrigo Duterte.\n\n“Bigla pong nagkaroon ng amnesia,” Diokno said, adding that the public expected explanations but was instead presented with “puro drama, palusot at pagdadahilan.”\n\nWATCH: https://www.youtube.com/watch?v=KVrV-r4GOWo - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Eonju: \"Final warning light is on for the administration; impeachment motion likely to be dismissed\" [Current Affairs Show] - 아시아경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Korea University students to discuss condemning chief justice impeachment - Chosunbiz",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Constitutional Court to Proceed With Chief Justice Jo Impeachment Trial Similar to Past Cases - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Professor Cha Jin-a: “Impeachment Is a Last-Resort Emergency Measure... Impeachment That Disrupts Trials and Appointments Violates the Separation of Powers” - 매일경제",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 14.8,
+        "deviation": 3.7,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[금/유가] 중동 유조선 피격에 유가 3% 급등…금리 우려 속 금값 2주래 최저 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[속보] 국제유가, 급등⋯WTI 2.97%↑ - 이투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "\"제주항공, 유가 하락에 2027년 영업익 상향…목표가↑\"-하나 - 한국경제",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "국제유가 4% 안팎 급등…중동 유조선 잇단 피격·美 원유재고 감소 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 11월 소매판매, 유가 하락에 보합‥소비는 견조 - MBC 뉴스",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "차익실현? 원유 인버스 ETN 팔아치운 개미…유가 추가하락 전망 - 연합뉴스",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 0.2,
+        "deviation": -0.2,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 34,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 23.77,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
