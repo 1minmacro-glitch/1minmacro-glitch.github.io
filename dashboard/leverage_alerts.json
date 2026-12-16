@@ -5109,9 +5109,8 @@
   },
   {
     "date": "2026-12-16",
-    "checked_at_utc": "2026-12-16T16:15:24.834568+00:00",
+    "checked_at_utc": "2026-12-16T17:00:19.890673+00:00",
     "threshold": 8.0,
-    "hits": [],
-    "source": "realtime_preclose"
+    "hits": []
   }
 ]
