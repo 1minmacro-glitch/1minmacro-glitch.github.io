@@ -4317,7 +4317,8 @@
           "15": -0.63,
           "16": 22.82,
           "17": -0.17,
-          "18": -5.94
+          "18": -5.94,
+          "19": -9.86
         }
       }
     ]
@@ -4866,7 +4867,8 @@
           "8": -19.95,
           "9": -1.06,
           "10": -19.58,
-          "11": -24.22
+          "11": -24.22,
+          "12": -27.38
         },
         "resolved": false
       },
@@ -4919,7 +4921,8 @@
           "7": 7.41,
           "8": 32.75,
           "9": 7.9,
-          "10": 1.67
+          "10": 1.67,
+          "11": -2.57
         },
         "resolved": false
       }
@@ -5014,7 +5017,8 @@
           "4": 30.17,
           "5": 60.88,
           "6": 30.77,
-          "7": 23.21
+          "7": 23.21,
+          "8": 18.08
         },
         "resolved": false
       },
@@ -5121,7 +5125,8 @@
         "date": "2026-12-14",
         "followup": {
           "1": -18.08,
-          "2": -22.82
+          "2": -22.82,
+          "3": -26.03
         },
         "resolved": false
       }
@@ -5141,64 +5146,20 @@
   },
   {
     "date": "2026-12-17",
-    "checked_at_utc": "2026-12-17T16:15:21.614741+00:00",
+    "checked_at_utc": "2026-12-17T17:00:22.613627+00:00",
     "threshold": 8.0,
     "hits": [
       {
         "ticker": "3SAL.L",
         "name": "Alphabet(숏)",
-        "latest_vol": 46985,
+        "latest_vol": 45003,
         "avg_vol": 5321,
-        "ratio": 8.8,
-        "price": 0.674,
+        "ratio": 8.5,
+        "price": 0.651,
         "date": "2026-12-17",
         "followup": {},
-        "resolved": false,
-        "opportunity": {
-          "ticker": "3SAL.L",
-          "fetched_at_utc": "2026-12-17T16:15:20.962881+00:00",
-          "as_of_candle": "2026-12-17",
-          "opportunity_score": 66.67,
-          "components": {
-            "rvol": {
-              "score": 30.0,
-              "ratio": 8.83,
-              "max": 30,
-              "source": "yfinance Volume"
-            },
-            "trend": {
-              "score": null,
-              "max": 25,
-              "source": "yfinance OHLC"
-            },
-            "vol_price_match": {
-              "score": 0.0,
-              "max": 15,
-              "same_day_pct": -15.7,
-              "source": "yfinance OHLCV"
-            },
-            "relative_strength": {
-              "score": null,
-              "max": 15,
-              "source": "yfinance(ETF+benchmark)"
-            },
-            "short_squeeze": {
-              "score": null,
-              "max": 10,
-              "source": "yfinance .info(FINRA 집계)"
-            }
-          },
-          "flags": {
-            "event_distance": null,
-            "regime_vol": {
-              "vix": 21.2,
-              "vix_3mo_avg": 19.87,
-              "regime": "평상시"
-            }
-          }
-        }
+        "resolved": false
       }
-    ],
-    "source": "realtime_preclose"
+    ]
   }
 ]
