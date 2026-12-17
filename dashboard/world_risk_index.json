@@ -7399,5 +7399,416 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "checked_at_utc": "2026-12-17T23:00:31.155820+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "이 대통령, 멕시코 ‘한국 화장품 관세 면제’ 검토에 “신속한 검토 감사” - 채널A",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "올해 캐나다향 철강 수출 27% 급증…관세 면제 범위 확대 땐 날개 달까 - 뉴시스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\" - MBC 뉴스",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "李 대통령 “멕시코, 韓 화장품 관세 면제 검토 공식화 감사”…‘모두의 AI’ 격려도 당부 - https://www.sisaworld.kr/",
+            "direction": "완화",
+            "score": -30
+          },
+          {
+            "title": "Trade truce: What threatens an extension of the tariff pause - Table.Briefings",
+            "direction": "완화",
+            "score": -30
+          }
+        ],
+        "moving_avg_30d": 1.7,
+        "deviation": -1.7,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "中 \"미중 무역전쟁 휴전 연장할 것\" - 연합뉴스TV",
+            "direction": "완화",
+            "score": -35
+          },
+          {
+            "title": "중국, 미중 무역전쟁 휴전 추가 연장 방침…내년 1월10일 만료 - 전남일보|진일보",
+            "direction": "완화",
+            "score": -35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": -0.3,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 5.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "미 재무장관, 연준에 과도한 금리 인상 경계…경기 둔화 징후 지적 - 전남일보|진일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준의 금리 인상과 미국채 금리 하락의 의미 - 치과신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 - 제민일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속 > 시애틀 뉴스/핫이슈 - SeattleN",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준, 12월 기준금리 25bp 인상…추가 긴축 예고 [투자 노하우] - SBS Biz",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영 - 더구루",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "월가 전문가 \"연준, 내년 1월 마지막 금리 인상…추가 긴축은 정책 실수\" - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 이어 ECB도 금리 인상…예금금리 0.25%포인트 올려 - 아주경제",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Santiment: 연준 금리 인하 전 비트코인 바닥 가능성 - Bitcoin News",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "또 금리인상에 차가워진 트럼프 \"워시에 실망\"…파월처럼 갈라서나 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "The Fed's Rate Hike Cuts Both Ways for Credit Unions - CUTimes",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed Official Signals Extended Rate Hikes: Impact on Banking and Insurance Sectors - FF News",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Fed's Hammack sees more 2027 rate hikes - mpamag.com",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 9.9,
+        "deviation": -4.9,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 18.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "고려대 학생총회서 ’曺 탄핵 규탄’ 의결…계엄 후 2년 만 개최 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘대법원장 탄핵 규탄’ 놓고 고려대 학생총회 소집…계엄 이후 2년 만 - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "금태섭 “정청래 ‘단합대회용 탄핵’, 尹 ‘경고용 계엄’과 뭐가 다르냐” - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'尹 계엄' 후 2년만 개의…고려대 학생총회, '曺 탄핵' 규탄 본격 논의 - 매일일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 후 첫 학생총회…'탄핵 규탄 결의안' 나오나 - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵에 반대하는 진보 인사들에게 - OhmyNews",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 전엔 계엄 반대, 이번엔 대법원장 탄핵 반대…대학가 반발 이유는 - 머니투데이",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "금태섭, 정청래 겨냥 \"'단합대회용' 탄핵…尹 경고성 계엄과 무엇이 다른가\" - 뉴시스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"탄핵 규탄할 지 묻겠다\"…고려대, 계엄 이후 다시 광장으로 [포크뉴스] - m.mbn.co.kr",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원장 탄핵에 고려대 학생들 한자리에… 계엄 이후 2년 만에 학생총회 소집 - 서울경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄핵] - 부산파이낸셜뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘조희대 탄핵 규탄’…고려대, 계엄 2년 만에 학생총회 소집 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'계엄 반대' 2년 만에 다시 학생총회…'曺 탄핵'에 술렁이는 고려대 - 뉴스1",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 이후 2년만에 광장 나온 고려대 1000명 \"대법원장 탄핵 규탄\" - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고려대, ‘조희대 탄핵 규탄’ 학생총회 소집…계엄 이후 2년 만 - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'선택적' '복붙' 논란, 계엄 때와 비교해 보니 - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "계엄 2년 만에 광장 나서는 고대생들…시국선언 불길 퍼진다 - 중앙일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[편집자 칼럼] \"MBC의 계엄 비판과 SBS의 탄핵 남용 지적, 민주당의 언론관 달라졌나\" - 채널제주",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵심판에서 물어야 할 것들 - 세상을 바꾸는 시민언론 민들레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "새벽 추위 뚫은 고대생 2000여명…'曺 탄핵 규탄' 결의안 채택 - 이데일리",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The Impeachment of South Korea’s Chief Justice - Foreign Policy in Focus",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judges resign as impeachment sparks judicial turmoil - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "About 1,000 Korea University Students Gather to Condemn Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Explained: Philippines Political Crisis After Duterte's 'Guilty' Impeachment Verdict | Spotlight - Firstpost",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Seong-gwon Launches Busan Petition Drive to Reject Cho Impeachment... “Overcome National Crisis by Uniting Citizens’ Hopes” - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Today’s headlines: Sara Duterte impeachment, dead sea turtles | The wRap | December 18, 2026\n\nhttps://www.rappler.com/video/daily-wrap/december-16-2026/ - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The 'Equality Before the Law' Tie Draws Attention Again Amid Impeachment Crisis - 아시아경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Philippine Senate votes for verdict of impeachment against Vice President Sara Duterte - Anadolu Ajansı",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Rappler. . Prosecution: Sara Duterte’s explanations in impeachment trial ‘ampaw’ | The wRap\n\nHere are today's headlines – the latest news in the Philippines and around the world:\n\n* Luistro compares Sara Duterte to ampaw: Hard on the outside, hollow on the inside \n* Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte \n* Sara Duterte challenges SC ruling on impeachment conviction threshold \n* Claims of vote-buying, political pressure intensify ahead of Sara trial verdict \n* Romblon mass sea turtle deaths are 'a national crisis.' What's being done?\n\n https://www.rappler.com/video/daily-wrap/december-16-2026/ - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Long Way to Go in Persuading Public on Impeachment: Jung Chung-rae's Remarks Stir Controversy - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Students Say Democratic Party Ignored Democratic Procedure in Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "'VALID PARIN 'YUNG 'IF YOU ARE NOT FIT, YOU CANNOT SEAT''\n\nSenator-judge Alan Peter Cayetano on Thursday said this ahead of the Senate impeachment verdict of Vice President Sara Duterte.\n\nThe senator made this statement during the impeachment trial of late chief justice Renato Corona who was convicted in 2012.\n\n\"Valid parin 'yung 'if you are not fit, you cannot seat' but you have to look at it in the context of everything,\" Cayetano said. (Video by Mark Ernest Villeza/The Philippine STAR) - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Daily Guardian. . 𝐂𝐚𝐲𝐞𝐭𝐚𝐧𝐨 𝐯𝐨𝐭𝐞𝐬 𝐟𝐨𝐫 𝐦𝐢𝐬𝐭𝐫𝐢𝐚𝐥\n\nWATCH: Senator-judge Alan Peter Cayetano voted for a mistrial, saying he could neither acquit nor convict Vice President Sara Duterte.\n\n“By conscience I cannot vote to acquit Vice President Sara Duterte. But I also cannot vote to convict her.”\n\nCayetano questioned the fitness of the Senate impeachment court and the trial itself as he explained his vote. | Senate screengrab/YouTube \n\n#DailyGuardian - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2030 Generation's Quiet Anger Boils Over Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The Senate impeachment court convicted Vice President Sara Duterte on Thursday, Dec. 17, over allegations of unexplained wealth, removing her from the country’s second-highest elected post and barring her from public office for life.\n\nLink to the full story in comment section. - Facebook",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "First Student General Assembly Since Martial Law... Will 'Impeachment Condemnation Resolution' Be Adopted? - SBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 15.0,
+        "deviation": 3.0,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 5.0,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "중동 유조선 피격에…국제유가 4% 넘게 급등 - 한국경제",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[금/유가] 중동 유조선 공격에 유가 4% 급등…달러 약세에 금값 1% 반등 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제유가 4% 급등…이란, 중동 유조선 공격 확대 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[속보] 국제유가 급등⋯WTI 4.O5%↑ - 이투데이",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제유가, 4% 넘게 급등…중동 유조선 피격에 공급 우려 - SBS Biz",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미국 국채금리 이틀째 상승…유가 급등에 10년물 5% 육박 - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[美특징주]에너지株, 이란 유조선 공격 확대에 국제유가 3% 급등…동반 강세 - 이데일리",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 0.2,
+        "deviation": 4.8,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 26,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 20.38,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 5.12,
+          "win_rate_20d": 51.3,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "20-25 주의",
+          "fwd_20d_mean": 3.21,
+          "win_rate_20d": 56.6,
+          "n_independent_episodes": 130,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
