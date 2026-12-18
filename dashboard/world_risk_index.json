@@ -7810,5 +7810,361 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "checked_at_utc": "2026-12-18T23:00:30.715530+00:00",
+    "categories": {
+      "관세·무역전쟁": {
+        "avg_score": 0.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "중국산 봉강 관세 부과 두고 특수강봉강 업계 vs 중소 부품업계 ‘줄다리기 팽팽’ - 철강금속신문",
+            "direction": "악화",
+            "score": 30
+          }
+        ],
+        "moving_avg_30d": 1.6,
+        "deviation": -0.8,
+        "is_warn": false
+      },
+      "전쟁·지정학": {
+        "avg_score": 0.9,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "[우유 생존 전쟁] ①무너진 관세 장벽…’반값 외산’ 공습 By EBN - Investing.com 한국어",
+            "direction": "악화",
+            "score": 35
+          }
+        ],
+        "moving_avg_30d": 0.3,
+        "deviation": 0.6,
+        "is_warn": false
+      },
+      "Fed·금리": {
+        "avg_score": 8.1,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "연준 해맥 \"내년 추가 금리 인상 필요\"…트럼프 \"연준에 실망\" - 블루밍비트",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 윌리엄스 “AI 열풍, 금리 추가 인상 압력 될 것” - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "긴축 고삐 죈 美·유럽·日…내년엔 인상 속도 갈릴 듯 - 뉴시안",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준의 금리 인상과 미국채 금리 하락의 의미 - 치과신문",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "도널드 트럼프, 연준 금리인상 후 2.3조 달러 증시 충격 탓 - BeInCrypto",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "연준 관계자들, 인플레이션 억제를 위해 2027년에 추가 금리 인상 시사 - Bitcoin News",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "미 재무장관, 연준에 과도한 금리 인상 경계…경기 둔화 징후 지적 - 전남일보|진일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "일본은행·미 연준 주도 글로벌 긴축 사이클…비트코인(BTC)·금에 부담 - CoinDesk",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美·日·유로존, 9월 이어 또 금리 동반 인상…日 연 1.5% - 조선일보",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "美 달러화 가치 20개월 만에 최고치…연준 금리 인상 전망 반영 - 더구루",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금값, 연준 추가 금리 인상 전망에 달러 강세…주간 약 2% 하락 - Investing.com 한국어",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "금리 인하 기대하고 앉혔더니 인상…트럼프, 워시에 \"아직은 실망\" - 뉴스핌",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+            "direction": "완화",
+            "score": -25
+          },
+          {
+            "title": "Fed rate hikes can make debt more expensive. Here's how to save - USA Today",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - The Motley Fool",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking - Nasdaq",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - Yahoo Finance",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
+            "direction": "완화",
+            "score": -25
+          }
+        ],
+        "moving_avg_30d": 9.7,
+        "deviation": -1.6,
+        "is_warn": false
+      },
+      "정치불안·선거": {
+        "avg_score": 14.5,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "'탄핵 반대' 릴레이 판사회의...대법 \"조희대, 계엄 위헌성 가장 먼저 지적\" - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘탄핵 규탄’ 고려대에 김계리 \"생일 선물\"...정작 총회에선 계엄 비판 잇따라 - JTBC",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원 \"조희대, 12·3 계엄 위헌성 가장 먼저 지적\"…탄핵 사유 반박 - www.hidomin.com",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법, 국회 답변서에 \"曺원장, 계엄 위헌성 가장 먼저 지적\" - 연합뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "법원행정처, 조희대 탄핵 사유 반박... \"계엄 위헌성 가장 먼저 지적\" - 법률방송뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고려대 학생총회서 ’曺 탄핵 규탄’ 의결…계엄 후 2년 만 개의 - 연합뉴스TV",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "“대법원장 탄핵 반대하나, 계엄 법원의 ‘죽음’ 앞에 조희대 침묵은 위헌” - 로리더",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로 - 더팩트",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "법원행정처 “曺 대법원장, 계엄 위헌성 가장 먼저 지적” - 법률신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "조희대 탄핵심판에서 물어야 할 것들 - 세상을 바꾸는 시민언론 민들레",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 “고려대, 나라가 어려울 때면 나서줘···계엄·조희대 탄핵 모두 민주공화정 파괴” - 주간경향",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법 \"조희대, 계엄 위헌성 가장 먼저 지적\"…'해제 의결~尹선언 3시간 반' 언급 없어 - KBC광주방송",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "‘대법원장 탄핵 규탄’ 놓고 고려대 학생총회 소집…계엄 이후 2년 만 - KBS 뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법 \"조희대, 계엄 당일 간부회의서 위헌성 가장 먼저 지적\"…국회에 답변서 - 뉴스핌",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법 조희대, 계엄 위헌성 첫 지적…탄핵심판 쟁점은 사법권 수호 의무 - 아주경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "한동훈 \"고려대생들 존경한다…계엄과 대법원장 탄핵 모두 민주공화정 파괴\" - 매일신문",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "[LAW투데이] 대법원장, 계엄에 맞서야 했나 / 조희대 탄핵 분석 ① - 법률방송뉴스",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "2년 만에 열린 학생총회...고려대 \"조희대 탄핵 규탄\" - YTN",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "고려대 ‘조희대 탄핵 규탄 결의’ 새벽 2시58분 채택···불법계엄 이후 2년만 - 주간경향",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "대법원 “조희대, 가장 먼저 계엄 위헌성 지적했다” - 시사저널",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Cho Hee-dae Impeachment Motion Stirs South Korean Courts Over Statements, Resignations - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "The Impeachment of South Korea’s Chief Justice - Foreign Policy in Focus",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Explained: Philippines Political Crisis After Duterte's 'Guilty' Impeachment Verdict | Spotlight - Firstpost",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Korea University students condemn chief justice's impeachment - upi",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Nwifuru intervenes in legislative crisis as Assembly reverses impeachment - Nigerian NewsDirect",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Judges resign as impeachment sparks judicial turmoil - Korea JoongAng Daily",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Lee Seong-gwon Launches Busan Petition Drive to Reject Cho Impeachment... “Overcome National Crisis by Uniting Citizens’ Hopes” - 매일경제",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "About 1,000 Korea University Students Gather to Condemn Chief Justice Impeachment - 조선일보",
+            "direction": "악화",
+            "score": 20
+          },
+          {
+            "title": "Notice of judgment served to Sara Duterte – impeachment court - Rappler",
+            "direction": "악화",
+            "score": 20
+          }
+        ],
+        "moving_avg_30d": 15.2,
+        "deviation": -0.7,
+        "is_warn": false
+      },
+      "유가·에너지": {
+        "avg_score": 3.8,
+        "headline_count": 40,
+        "matched": [
+          {
+            "title": "국제유가, 이틀간 급등세 진정되며 혼조…브렌트유 90달러 - 연합뉴스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓ - 연합인포맥스",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "국제유가, 이틀간 급등 뒤 혼조 마감…브렌트유 0.40%↑·WTI 0.32%↓ - 뉴스1",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[인도증시] 유가 급등·AI주 반등 부담 속 강보합 마감...태양광·인디고 약세 뚜렷 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "[금/유가] 중동 유조선 공격에 유가 4% 급등…달러 약세에 금값 1% 반등 - 뉴스핌",
+            "direction": "악화",
+            "score": 25
+          },
+          {
+            "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers - Crude Oil Prices Today | OilPrice.com",
+            "direction": "악화",
+            "score": 25
+          }
+        ],
+        "moving_avg_30d": 0.4,
+        "deviation": 3.4,
+        "is_warn": false
+      }
+    },
+    "warn_categories": [],
+    "composite_alert": false,
+    "composite_score": 25,
+    "composite_label": "주의",
+    "vix_buy_signal": {
+      "available": true,
+      "vix": 17.39,
+      "regime": "평상시",
+      "tickers": {
+        "SOXL": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 3.63,
+          "win_rate_20d": 53.8,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        },
+        "TQQQ": {
+          "band": "15-20 보통",
+          "fwd_20d_mean": 2.11,
+          "win_rate_20d": 60.0,
+          "n_independent_episodes": 148,
+          "low_confidence": false
+        }
+      }
+    }
   }
 ]
